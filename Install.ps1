@@ -136,7 +136,7 @@ function Get-CC2ReShade {
     if ((Get-CC2Hash $engine) -ne $dllHash) { throw 'Контрольная сумма ReShade32.dll не совпала.' }
     return ,$engine
 }
-function Add-CC2File([string]$File,[byte[]]$Data,[string]$Hash,[string]$Previous) {
+function Add-CC2File([string]$File,[byte[]]$Data,[string]$Hash,[string[]]$Previous) {
     if ($destinations.ContainsKey($File)) { throw "Повторный путь $File" }
     $destinations[$File]=$true
     if ($null -ne $Data -and (Get-CC2Hash $Data) -ne $Hash) { throw "Ошибка проверки комплекта — $File" }
@@ -144,7 +144,7 @@ function Add-CC2File([string]$File,[byte[]]$Data,[string]$Hash,[string]$Previous
     if ([IO.File]::Exists($File)) {
         $current=Get-CC2Hash ([IO.File]::ReadAllBytes($File))
         if ($current -eq $Hash) { return }
-        if ($Previous -and $current -eq $Previous -and (
+        if ($Previous -and $current -in $Previous -and (
             $File.StartsWith("$modRoot\NavalAirWing\",[StringComparison]::OrdinalIgnoreCase) -or
             $File.StartsWith("$modRoot\RevolutionWhiteHot\",[StringComparison]::OrdinalIgnoreCase)
         )) {
@@ -238,7 +238,7 @@ function Write-CC2File($Item) {
 
 $interactive = !$Mode
 if ($interactive) {
-    Write-Host 'Carrier Command 2  |  V7 beta'
+    Write-Host 'Carrier Command 2  |  V7 beta 3'
     Write-Host '1 — весь комплект     2 — авиация     3 — тепловизор'
     Write-Host '4 — наземная техника   5 — авиация и наземная техника'
     Write-Host 'White Hot использует Lua при активном Revolution, в обычной игре добавляется ReShade с reshade.me.'
@@ -279,8 +279,8 @@ foreach ($name in $enabled) {
     $base="$modRoot\$name"
     $files=$catalog.$name
     $parts=([IO.File]::ReadAllText("$root\patches\$name.json") | ConvertFrom-Json)
-    $expected=@{NavalAirWing=159;GroundForcesRU=67;WhiteHot=6;Su33Pylons=2;RevolutionWhiteHot=3}[$name]
-    if ($revolution -and $name -eq 'GroundForcesRU') { $expected=66 }
+    $expected=@{NavalAirWing=181;GroundForcesRU=68;WhiteHot=6;Su33Pylons=2;RevolutionWhiteHot=3}[$name]
+    if ($revolution -and $name -eq 'GroundForcesRU') { $expected=67 }
     $adapt=@()
     if ($name -in 'NavalAirWing','GroundForcesRU') { $adapt=@($profileParts.$name) }
     if (($files.Count + $parts.Count + $adapt.Count) -ne $expected) { throw "Неполный комплект $name" }
@@ -292,14 +292,14 @@ foreach ($name in $enabled) {
     foreach ($part in $parts) {
         if ($part.path -notmatch '^(game_objects|locale|textures|shaders)/.+\.(xml|csv|txtr|glsl)$') { throw 'Неизвестный тип ресурса.' }
         $bytes=Get-CC2PatchedAsset $part
-        Add-CC2File (Get-CC2File "$base\content" $part.path) $bytes $part.outputSHA256
+        Add-CC2File (Get-CC2File "$base\content" $part.path) $bytes $part.outputSHA256 $part.previousSHA256
     }
     foreach ($part in $adapt) {
-        if ($part.path -notmatch '^game_objects/vehicle_chassis_(wing_heavy|rotor_small|wheel_small|wheel_medium|wheel_mule)\.xml$') { throw 'Неизвестное шасси.' }
+        if ($part.path -notmatch '^game_objects/vehicle_chassis_(wing_heavy|wing_small|rotor_small|wheel_small|wheel_medium|wheel_mule)\.xml$') { throw 'Неизвестное шасси.' }
         $bytes=Get-CC2PatchedAsset $part $sourceRoot
         $target=Get-CC2File "$base\content" $part.path
         $profileFiles[$target]=$true
-        Add-CC2File $target $bytes $part.outputSHA256
+        Add-CC2File $target $bytes $part.outputSHA256 $part.previousSHA256
     }
     if ([IO.Directory]::Exists($base)) {
         foreach ($f in [IO.Directory]::EnumerateFiles($base,'*',[IO.SearchOption]::AllDirectories)) {

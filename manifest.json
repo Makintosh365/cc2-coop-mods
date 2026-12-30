@@ -31,7 +31,8 @@
     {
       "target": "content/meshes/map/vehicle_wireframe/carrier_map_smallplane.mesh",
       "source": "mods/NavalAirWing/content/meshes/map/vehicle_wireframe/carrier_map_smallplane.mesh",
-      "sha256": "ad238396c3466d59ec87eb5cf2cb0959cef2fb3428e5c7c56bbe3ce8f38c3a36"
+      "sha256": "4ac12575b46b2aadb476d8c4097cff54a1af1ccf4ee7a4adcbac83f13b39822d",
+      "previousSHA256": "ad238396c3466d59ec87eb5cf2cb0959cef2fb3428e5c7c56bbe3ce8f38c3a36"
     },
     {
       "target": "content/meshes/projectiles/projectiles/bomb_1.mesh",
@@ -621,114 +622,241 @@
       "previousSHA256": "197822db6504e8a824e983359ec0ecba4c574c0ec23b304dc44b6ccc966fd9ea"
     },
     {
+      "target": "content/meshes/vehicles/small_plane/smallplane_backdoor1_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_backdoor1_left.mesh",
+      "sha256": "9ee29baf049ec34a18dae77c28e8cf1262aafc123f45795fc7c7812fb8aaa94e"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane/smallplane_backdoor1_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_backdoor1_right.mesh",
+      "sha256": "ac3a7706829eb2fcf73870150b6dc937071863c16c72bcdcf5988f0865a297af"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane/smallplane_backdoor2_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_backdoor2_left.mesh",
+      "sha256": "778ee75872ea0de4c4fad70ff4179642198c9e2a928f0dc8ab246e36740fbc0f"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane/smallplane_backdoor2_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_backdoor2_right.mesh",
+      "sha256": "8b49455a05a3b60e12940d0fbb9fe3582edcac3fb60d6f93af55c4e64cc08b62"
+    },
+    {
       "target": "content/meshes/vehicles/small_plane/smallplane_backwheel.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_backwheel.mesh",
-      "sha256": "fe401335c095c609aae61005b9219c88519ace13beec3b546a5a4a0fc924b961"
+      "sha256": "36fb5323bb2aec40507c042c8894c6704646cc9f607c77ef3eb948cdaed7380e",
+      "previousSHA256": "fe401335c095c609aae61005b9219c88519ace13beec3b546a5a4a0fc924b961"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane/smallplane_backwheelbar_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_backwheelbar_left.mesh",
+      "sha256": "5e721feeb1138622088e52af74b7868029c04b316ed52b78e0b7bd24fdcf6c23"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane/smallplane_backwheelbar_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_backwheelbar_right.mesh",
+      "sha256": "f8867f2c321e1447602a18be5c0ebf6e75a7bc22b32aa59a7bc6f126e768b46d"
     },
     {
       "target": "content/meshes/vehicles/small_plane/smallplane_base.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_base.mesh",
-      "sha256": "b4abac368484a40b658d2b6f52de9d4796f47d59ada2ef9976b70584717eee64"
+      "sha256": "dfe00f9b3daab79505d2742191651a1b07e6352c4db7f73aa6a916731a8b52d6",
+      "previousSHA256": "b4abac368484a40b658d2b6f52de9d4796f47d59ada2ef9976b70584717eee64"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane/smallplane_frontdoor.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_frontdoor.mesh",
+      "sha256": "7f3b56f7d5b6859b513a31668a189046c00162d10712d11ac5e447d79aaab50a"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane/smallplane_frontdoor_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_frontdoor_left.mesh",
+      "sha256": "89f384da9980bbade09f9dd3486acf5d6ed58c2a97d84ad454a00f32340ecc82"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane/smallplane_frontdoor_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_frontdoor_right.mesh",
+      "sha256": "ad602fb0213a17ef905911a3f160c5cacb1ad41541228e87cd699ad9a727ce26"
     },
     {
       "target": "content/meshes/vehicles/small_plane/smallplane_frontwheel.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_frontwheel.mesh",
-      "sha256": "3b107e981e84e59438f5c125c76551a41fddd7013e57bfca39275d4dd42e744c"
+      "sha256": "9dae1ec474525dedc6217260af2e66c4099cfdda1a368117586b1dcfded5b26f",
+      "previousSHA256": "3b107e981e84e59438f5c125c76551a41fddd7013e57bfca39275d4dd42e744c"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane/smallplane_frontwheelpart.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_frontwheelpart.mesh",
+      "sha256": "377aaa501ad5b1a8b4d6665c31dc5be9d3884a0cab7b00649a87dce5ea946787"
     },
     {
       "target": "content/meshes/vehicles/small_plane/smallplane_propeller.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_propeller.mesh",
-      "sha256": "c3af4a73af5f90faa1b5415deb42dcce3c52bcd2bd66a2db1458e5e7e1c17753"
+      "sha256": "749622346f3f6ec886194bcd06ec81e995cabcb764ede75649931420f06a3af1",
+      "previousSHA256": "c3af4a73af5f90faa1b5415deb42dcce3c52bcd2bd66a2db1458e5e7e1c17753"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane/smallplane_propellerplane_midspin.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_propellerplane_midspin.mesh",
+      "sha256": "f7ac633bdf4dd454f0f3ff612204d0f976ba94d43e1798b5688464ae10ffbb94"
     },
     {
       "target": "content/meshes/vehicles/small_plane/smallplane_wingflap_left.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_wingflap_left.mesh",
-      "sha256": "c5f80823e1e38eb8f6d2cb04dfe6acbfce1c4ad95ece7faa7b18741d01970c69"
+      "sha256": "cd09022e83d5305f6977d09a5652e533fb1fc415eeaacf3f3f9f0b13b6074af3",
+      "previousSHA256": "c5f80823e1e38eb8f6d2cb04dfe6acbfce1c4ad95ece7faa7b18741d01970c69"
     },
     {
       "target": "content/meshes/vehicles/small_plane/smallplane_wingflap_right.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_wingflap_right.mesh",
-      "sha256": "cc85f85870f5b95ac064d9d52baf79bce141f985e49c0dd2a22fcc844bf2500c"
+      "sha256": "c61b6536ab05ab52a10107b77f46e9ef10f60bf9cf196741605a2496fed2517b",
+      "previousSHA256": "cc85f85870f5b95ac064d9d52baf79bce141f985e49c0dd2a22fcc844bf2500c"
     },
     {
       "target": "content/meshes/vehicles/small_plane/smallplane_wingflapback_left.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_wingflapback_left.mesh",
-      "sha256": "328260fbea6bc33824639f459cdd2b2d677ae440c25f8d8ee7ea67583181fa95"
+      "sha256": "65a515e2400fea08e5acd7d371db9d451400ce7dd4b1b6d4e6138fa5d03ebce2",
+      "previousSHA256": "328260fbea6bc33824639f459cdd2b2d677ae440c25f8d8ee7ea67583181fa95"
     },
     {
       "target": "content/meshes/vehicles/small_plane/smallplane_wingflapback_right.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_wingflapback_right.mesh",
-      "sha256": "b682df928754c62b5604276f115b28c0180ab52dcde4b0a61d137f5509e372e7"
+      "sha256": "4717c4021cada0a21c0158a35c4f36b9536466c9869b3089ae30feec90b6fc65",
+      "previousSHA256": "b682df928754c62b5604276f115b28c0180ab52dcde4b0a61d137f5509e372e7"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_backdoor1_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_backdoor1_right.mesh",
+      "sha256": "9a355037d7ad6f6d2d3da3cc7deb2e4e3d8f0285bdfff1bbb2805e93895bce75"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_backdoor2_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_backdoor2_left.mesh",
+      "sha256": "bf13ad90d090f0cfb8903ed04bcecacd392208ee7a8e5c49ca69817ffff996fd"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_backdoor2_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_backdoor2_right.mesh",
+      "sha256": "ba3da5a069e24a7ed710fa07850a85358a9d73b577cff7b12d2c747105fc8864"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_backdoor_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_backdoor_left.mesh",
+      "sha256": "a642ada5738933eb0c1b2daa48ad5212df591d045f38b6d9d98d69be4654dd80"
     },
     {
       "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_backwheel.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_backwheel.mesh",
-      "sha256": "f1ce10e40fe0ccd342f647c79fd15f7f0ba20ddb57d8396847b8abd796c5e64f"
+      "sha256": "812d6fc067b40d6c432268b2d09210629a5a233b44147d2e6b60b3e79969d298",
+      "previousSHA256": "f1ce10e40fe0ccd342f647c79fd15f7f0ba20ddb57d8396847b8abd796c5e64f"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_backwheelbar_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_backwheelbar_left.mesh",
+      "sha256": "206f15f61f8e12af571839305d75cda34cdb90f83e933b8a042e66b811317787"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_backwheelbar_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_backwheelbar_right.mesh",
+      "sha256": "d03576d408b9e3ecc1c2abbeceebf94ae803974dcf88aaf8d098326f50b01076"
     },
     {
       "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_base.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_base.mesh",
-      "sha256": "3617eae30f04241556c9c45c322343f6d6939b4ae4ecac4e761e95f09d575eb8"
+      "sha256": "24f628ce998012f7306f2af93a400fe7f871f58dba6bb596a6445d7fe109e7a8",
+      "previousSHA256": "3617eae30f04241556c9c45c322343f6d6939b4ae4ecac4e761e95f09d575eb8"
     },
     {
       "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_base_back.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_base_back.mesh",
-      "sha256": "9f9d6e2c4084ee5f1d7abd3bd157e4e68f524bcb1ff0cebe9f55ee49fc3a8379"
+      "sha256": "765a23fbc60d5e040557c955afc6dfd9a54d7e75d258a5a937f2264024d7bdb3",
+      "previousSHA256": "9f9d6e2c4084ee5f1d7abd3bd157e4e68f524bcb1ff0cebe9f55ee49fc3a8379"
     },
     {
       "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_front.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_front.mesh",
-      "sha256": "5796b1ef9c4f2d857e09ecf002e612fc96b9062f511ce79f5511a6a493fcbd34"
+      "sha256": "f08309df61653c3e6c654b0a2e91b4444df21a4426f0b5b90dd7cd8f0b8680f7",
+      "previousSHA256": "5796b1ef9c4f2d857e09ecf002e612fc96b9062f511ce79f5511a6a493fcbd34"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_frontdoor.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_frontdoor.mesh",
+      "sha256": "be3354257a8ef1d421647a191c6095269fcc316e6e71dde2a9d7c579a0ac14d2"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_frontdoor_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_frontdoor_left.mesh",
+      "sha256": "64f1bf5ba0078ea8fbaaab5bb13b487985efb7dcf9a28d7a8512093191e275f2"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_frontdoor_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_frontdoor_right.mesh",
+      "sha256": "b0812908316a3afce721c836075304982328dead02ed64194267066cd9cd67f9"
     },
     {
       "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_frontwheel.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_frontwheel.mesh",
-      "sha256": "3796cbd63cd4546144586c3b1ec599099faace23f2a393eaba068f2954b908e0"
+      "sha256": "e73d6b4c7d24ccb50a83c3947fe901e9fa3f09c294bf641772d2c75e842e729b",
+      "previousSHA256": "3796cbd63cd4546144586c3b1ec599099faace23f2a393eaba068f2954b908e0"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_frontwheelpart.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_frontwheelpart.mesh",
+      "sha256": "5090959e96ff3c83ab7dc040c4b5be1809665131c6a35d94a81a492173808d4d"
     },
     {
       "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_propeller.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_propeller.mesh",
-      "sha256": "e5b80c2889909c3359d2bb803469a2d0ea8e0b5582a9743fc2acb302b9548cca"
+      "sha256": "1efb3ef440069718978d180334e08ef22efae1877736ff7f8c64981f834406e5",
+      "previousSHA256": "e5b80c2889909c3359d2bb803469a2d0ea8e0b5582a9743fc2acb302b9548cca"
     },
     {
       "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_tail.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_tail.mesh",
-      "sha256": "6f816e5000e70eca5a7c723929bb59c8e81a99df2335a5e70865f6546a7e6f04"
+      "sha256": "0960ab42f238ed470b9e8d5094bd1c4debf85333e2fe78e74649acc933de08c4",
+      "previousSHA256": "6f816e5000e70eca5a7c723929bb59c8e81a99df2335a5e70865f6546a7e6f04"
     },
     {
       "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_wing_end.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_wing_end.mesh",
-      "sha256": "492480023f8641379dc2d015a0ad548f01744e9771f4f5f3f8cad69b96e4c943"
+      "sha256": "0ccc78414455204f4cbbf1c8f3cd4fcf0485045d7da0fd19c96a3e1e98a561b3",
+      "previousSHA256": "492480023f8641379dc2d015a0ad548f01744e9771f4f5f3f8cad69b96e4c943"
     },
     {
       "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_wing_left.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_wing_left.mesh",
-      "sha256": "0985a82ad0c60a0aadaf4bb1426e8beb58a19c427199ee09074510e2fa5d8e8e"
+      "sha256": "45d5736805177c00bfa06c4bd3faf10ef0a1a198d1646098aa08fcc7d97a5d70",
+      "previousSHA256": "0985a82ad0c60a0aadaf4bb1426e8beb58a19c427199ee09074510e2fa5d8e8e"
     },
     {
       "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_wing_right.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_wing_right.mesh",
-      "sha256": "da245721e6632ff0710240e6c9a758fbd0f70d80a479b94e3d2d1cb7d60e5498"
+      "sha256": "02549bced95b24264c5c41160eeae948f329526826098b1fd60e75abd24e6c85",
+      "previousSHA256": "da245721e6632ff0710240e6c9a758fbd0f70d80a479b94e3d2d1cb7d60e5498"
     },
     {
       "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_wingflap_left.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_wingflap_left.mesh",
-      "sha256": "278f8964792dc44b0650d818a1bfb3649a9c4dd1d5c0e1d7ba7eccdf717d1db3"
+      "sha256": "b214df8d06289b531f955f5f3a8f698864ad6dceb638a0202ed05dd3bbfa2939",
+      "previousSHA256": "278f8964792dc44b0650d818a1bfb3649a9c4dd1d5c0e1d7ba7eccdf717d1db3"
     },
     {
       "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_wingflap_right.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_wingflap_right.mesh",
-      "sha256": "c42a5840dbe85c2928a6fbdddb30d866553f2a4f131a62e1f4d1ba3618887f91"
+      "sha256": "112e74dce87568d7fa8ac2747e8680dabc46c795f3e45ace7a0c22b9ed109cf0",
+      "previousSHA256": "c42a5840dbe85c2928a6fbdddb30d866553f2a4f131a62e1f4d1ba3618887f91"
     },
     {
       "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_wingflapback_left.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_wingflapback_left.mesh",
-      "sha256": "c9cfe912d7f78f791a22d8d015f3082ce5fa164fc27c44b5aa0ca3d2367d9ee7"
+      "sha256": "30c6d0e534b453d8517ccf44240680b4a65482f07a281653558732a58b13b190",
+      "previousSHA256": "c9cfe912d7f78f791a22d8d015f3082ce5fa164fc27c44b5aa0ca3d2367d9ee7"
     },
     {
       "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_wingflapback_right.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_wingflapback_right.mesh",
-      "sha256": "86157d4dd73bca2475733935d3a71ccbb2a6b2b73bd74fd8197f4034e198c81f"
+      "sha256": "168e209f446a4c49a2307fd53ef1afe9f3a65874dcee14003a793ad0c320ad0e",
+      "previousSHA256": "86157d4dd73bca2475733935d3a71ccbb2a6b2b73bd74fd8197f4034e198c81f"
     },
     {
       "target": "content/meshes/vehicles/vehicle_lods/largehelicopter_base_low.mesh",
@@ -750,18 +878,23 @@
     {
       "target": "content/meshes/vehicles/vehicle_lods/smallplane_base_low.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/vehicle_lods/smallplane_base_low.mesh",
-      "sha256": "951efaa31768d6669a37c798640b28b7d7ea3222f340f885e91c5025e545ffae"
+      "sha256": "b6981cf651332678266732fedb880c5dcf1ee4febfd87a1374665874babf7add",
+      "previousSHA256": "951efaa31768d6669a37c798640b28b7d7ea3222f340f885e91c5025e545ffae"
     },
     {
       "target": "mod.xml",
       "source": "mods/NavalAirWing/mod.xml",
-      "sha256": "55c257828ead870b4899aabce2f0b0df33f9d2ae648492cca1e949946cb893f8",
-      "previousSHA256": "05a7314eb50bf9fa0156eefdadba3587175bb0bd320cce641a1cdf25ecaafa7f"
+      "sha256": "27079f765f0fc0a32dbbc2e42828b37a9db3d1ccccdfbf0b0f1a269a89eaab53",
+      "previousSHA256": [
+        "05a7314eb50bf9fa0156eefdadba3587175bb0bd320cce641a1cdf25ecaafa7f",
+        "55c257828ead870b4899aabce2f0b0df33f9d2ae648492cca1e949946cb893f8"
+      ]
     },
     {
       "target": "thumbnail.png",
       "source": "mods/NavalAirWing/thumbnail.png",
-      "sha256": "818756bc66179aab385fccf7a45f9942a0078680572869f5e043bdad5558e31c"
+      "sha256": "5325735a75ad039e764620edaced22f89b352ba04a5d20d71396442c76195c47",
+      "previousSHA256": "818756bc66179aab385fccf7a45f9942a0078680572869f5e043bdad5558e31c"
     }
   ],
   "ReShade": [
@@ -1101,6 +1234,11 @@
       "target": "mod.xml",
       "source": "mods/GroundForcesRU/mod.xml",
       "sha256": "2b25a0d037d357a40208daf2b039e67ac8bb2eeb861d28f508615a46ce3f5579"
+    },
+    {
+      "target": "thumbnail.png",
+      "source": "mods/GroundForcesRU/thumbnail.png",
+      "sha256": "5013e78d2a28c53fbf879f46473c3dac0089f36972b3b563494f8ed2f9fc0a25"
     }
   ],
   "Su33Pylons": [
