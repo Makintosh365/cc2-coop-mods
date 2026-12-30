@@ -3692,5 +3692,135 @@
         "////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AA=="
       ]
     ]
+  },
+  {
+    "path": "game_objects/vehicle_attachment_hardpoint_bomb_1.xml",
+    "inputSHA256": "32a3a6eb0a1f228998ed21e14c42d3e7eb0f056a22db0501fb5c9959854b896b",
+    "outputSHA256": "1ba763e0b97a9028d9d1a4a29661d42bbf23a41d9a1afd15224597f08cc246ae",
+    "encoding": "utf8",
+    "edits": [
+      [
+        510,
+        15,
+        "-1.16999872e-01"
+      ]
+    ]
+  },
+  {
+    "path": "game_objects/vehicle_attachment_hardpoint_bomb_2.xml",
+    "inputSHA256": "99445a63cd55c7435829b6728053dcb56bd65ea9ba20bd64db85a72fc41f13b1",
+    "outputSHA256": "f5ad277a4d3ead56ef9fa2bf7066995163a22f62b4e4a0a109effc817fd46413",
+    "encoding": "utf8",
+    "edits": [
+      [
+        510,
+        15,
+        "-1.46000364e-01"
+      ]
+    ]
+  },
+  {
+    "path": "game_objects/vehicle_attachment_hardpoint_bomb_3.xml",
+    "inputSHA256": "92d37fece83738c0cfd53618b2bd1504f8898d07e7f9ea027d31ad9ee0301820",
+    "outputSHA256": "eaf6f91d329d19f07fb5d9e032dd03d87c66b3194291a014f3230a7ccc40a58d",
+    "encoding": "utf8",
+    "edits": [
+      [
+        510,
+        15,
+        "-2.03999993e-01"
+      ]
+    ]
+  },
+  {
+    "path": "game_objects/vehicle_attachment_hardpoint_missile_aa.xml",
+    "inputSHA256": "08d3ba902fd98e11528f9f1dfdcac490c4e36464f9e197802eb818dc0c7c033f",
+    "outputSHA256": "ce151b42f02c5bef50c1e7da09067d3683cd9364b357e1d14dd9967957fa98a1",
+    "encoding": "utf8",
+    "edits": [
+      [
+        516,
+        15,
+        "-6.39586000e-02"
+      ]
+    ]
+  },
+  {
+    "path": "game_objects/vehicle_attachment_hardpoint_missile_ir.xml",
+    "inputSHA256": "2c50771d46576a0bc8ec2c753f00753f157fe5cc4b27134981aead9b2c6114d1",
+    "outputSHA256": "45d64aef04dbf1be83d29656d2f21ecbc8ad2330bfa38438da1baf105d972b28",
+    "encoding": "utf8",
+    "edits": [
+      [
+        516,
+        15,
+        "-9.85589460e-02"
+      ]
+    ]
+  },
+  {
+    "path": "game_objects/vehicle_attachment_hardpoint_missile_laser.xml",
+    "inputSHA256": "2f21f62b4fafc8e36eafed6feec55cb6d6045cb21258902f1d1722e7c43daa76",
+    "outputSHA256": "db7b3f2b2086e66364f3512c54fa73b688f4c344753ba6c76fe6007d627525c3",
+    "encoding": "utf8",
+    "edits": [
+      [
+        516,
+        15,
+        "-1.11999667e-01"
+      ]
+    ]
+  },
+  {
+    "path": "game_objects/vehicle_attachment_hardpoint_missile_tv.xml",
+    "inputSHA256": "e0c1c56557be95bb70446a9856dd672044a9bb69bb41e128dd8a35089eeb97a1",
+    "outputSHA256": "69accb71d4ea26cb99aa6b7d2d9e5a93663dcc67885efeeac19e680a157fa091",
+    "encoding": "utf8",
+    "edits": [
+      [
+        537,
+        15,
+        "-1.10092946e-01"
+      ]
+    ]
+  },
+  {
+    "path": "game_objects/vehicle_attachment_hardpoint_torpedo.xml",
+    "inputSHA256": "1e5af80ad78675ee6fb6d8d2957b8f7187b2e5d0b79f45b44e49060acf931d65",
+    "outputSHA256": "2c6b7667ece57816a3bb4476348df1b7187f7e8c69cf369480895a0d3be094a7",
+    "encoding": "utf8",
+    "edits": [
+      [
+        535,
+        15,
+        "-2.34999872e-01"
+      ]
+    ]
+  },
+  {
+    "path": "game_objects/vehicle_attachment_hardpoint_torpedo_decoy.xml",
+    "inputSHA256": "d7ee75a22cfb256cf4dcc50aefe6bec66c1d075665bb0f7a08c546f0ba6e52e7",
+    "outputSHA256": "e902210ab972b4eeacbb75e36d397f70d04f9c458d44d297f9cf2bca353bf3ab",
+    "encoding": "utf8",
+    "edits": [
+      [
+        538,
+        15,
+        "-1.79999872e-01"
+      ]
+    ]
+  },
+  {
+    "path": "game_objects/vehicle_attachment_hardpoint_torpedo_noisemaker.xml",
+    "inputSHA256": "2bac81cd504f0cfd36e675fd51b436291aca75a75d3e0646267274f4698b4218",
+    "outputSHA256": "79113fa2e7141eb07487eedc3b1df079d149cd41e3e583f0cbf31034d9696e02",
+    "encoding": "utf8",
+    "edits": [
+      [
+        541,
+        15,
+        "-1.90000242e-01"
+      ]
+    ]
   }
 ]

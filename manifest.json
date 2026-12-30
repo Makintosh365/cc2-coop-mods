@@ -25,7 +25,8 @@
     {
       "target": "content/meshes/map/vehicle_wireframe/carrier_map_smallhelicopter.mesh",
       "source": "mods/NavalAirWing/content/meshes/map/vehicle_wireframe/carrier_map_smallhelicopter.mesh",
-      "sha256": "33c6088a582a1a479f38110cfb80fc140f102f45dbf0798983ee90c5e90d7a0f"
+      "sha256": "df04430540d28ad8d9bcc575dd1fd639021073427b84959d6a30ea062895adac",
+      "previousSHA256": "33c6088a582a1a479f38110cfb80fc140f102f45dbf0798983ee90c5e90d7a0f"
     },
     {
       "target": "content/meshes/map/vehicle_wireframe/carrier_map_smallplane.mesh",
@@ -318,29 +319,94 @@
       "sha256": "95fd4a37dea55aa50fdfe5b3bd3fe1f7ba07341a6327f53d1a4cc4af65573f40"
     },
     {
+      "target": "content/meshes/vehicles/manta_plane/manta_plane_backdoor_left_l.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_backdoor_left_l.mesh",
+      "sha256": "afbb874fbd043ffc17cdcf3e61ff425906acf7a8cf749a86ce448ca50e164a0d"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane/manta_plane_backdoor_left_r.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_backdoor_left_r.mesh",
+      "sha256": "fbeab0623644e0edf549729a1078f01d692aaf3e3fb0fad0fa6dc6b1508f9499"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane/manta_plane_backdoor_right_l.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_backdoor_right_l.mesh",
+      "sha256": "1ec81a50beb5da6ff46c74afa845986c8efc37ad6fb829a68ca73738ece67e3c"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane/manta_plane_backdoor_right_r.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_backdoor_right_r.mesh",
+      "sha256": "b89c5bfb91ef22ffd9c7cfa4e2b1e20e8b7a80357a2d74b5ac3426c3b5ce646f"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane/manta_plane_backlandinggear_b_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_backlandinggear_b_left.mesh",
+      "sha256": "1d9fc370fcbfcc596a95748d70617fa8e30675e58e477d5f781f123bf81545fb"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane/manta_plane_backlandinggear_b_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_backlandinggear_b_right.mesh",
+      "sha256": "94240927a4cc6813fb4698ceb6af24ec7412ed2047b3d4a8c43b562dcc4fc321"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane/manta_plane_backlandinggear_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_backlandinggear_left.mesh",
+      "sha256": "c0b3538a52b94a06f6573ddb7fa530e6a939778aa9a32a9cc7ca530f2a070458"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane/manta_plane_backlandinggear_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_backlandinggear_right.mesh",
+      "sha256": "49c0946d8ecc8fa64da5143342385352a0c81f5dc473f12eb6194993f88ec983"
+    },
+    {
       "target": "content/meshes/vehicles/manta_plane/manta_plane_backwheel.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_backwheel.mesh",
-      "sha256": "4717af842d60312ad9da1fa491c12c58919f765e6f96b3b2304b78ad7d9f47d7"
+      "sha256": "ba76a783b251084c2163b79fc8b4843329d26c0366667a04d3653bd4fbee0084",
+      "previousSHA256": "4717af842d60312ad9da1fa491c12c58919f765e6f96b3b2304b78ad7d9f47d7"
     },
     {
       "target": "content/meshes/vehicles/manta_plane/manta_plane_base.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_base.mesh",
-      "sha256": "47aa028807c587ef0a1dc79a3b19301981d74d0d397c1d6b64de7079a6d85f5a"
+      "sha256": "56d9d50b7af01ee988f4fd8d81f5ea4362f4e7bd2c9710227acb3e928269ab04",
+      "previousSHA256": "47aa028807c587ef0a1dc79a3b19301981d74d0d397c1d6b64de7079a6d85f5a"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane/manta_plane_frontdoor_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_frontdoor_left.mesh",
+      "sha256": "2039ae94429ae660d27fe0a9d73b402c833a1b806bf65a10637a7d072700b924"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane/manta_plane_frontdoor_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_frontdoor_right.mesh",
+      "sha256": "eb2a0c10c794d896f522bd6a21fe428c4dfbf11c5dceccb94105037bb9f63885"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane/manta_plane_frontlandinggear.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_frontlandinggear.mesh",
+      "sha256": "4c686f81e098350c15a1309aa8174ea5c023a06cf3805d74b0740db9b4faae64"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane/manta_plane_frontlandinggear_b.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_frontlandinggear_b.mesh",
+      "sha256": "2fd386428c416f433e6f09ae65843ec87d26f817ee275bb86d660f11d74df8bc"
     },
     {
       "target": "content/meshes/vehicles/manta_plane/manta_plane_frontwheel.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_frontwheel.mesh",
-      "sha256": "cd76d4cbfc79faf889498c1fe69041d0b70576d6c389100a05915a10bc1a746e"
+      "sha256": "de0c62f5dff2f1676cde727e047a436a5def8068e48424895c0ef5b37adfb3c5",
+      "previousSHA256": "cd76d4cbfc79faf889498c1fe69041d0b70576d6c389100a05915a10bc1a746e"
     },
     {
       "target": "content/meshes/vehicles/manta_plane/manta_plane_wingflap_left.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_wingflap_left.mesh",
-      "sha256": "e4e19be71489e01175811076f16062efb45ead034f32b79b6d139c6b2524e2b6"
+      "sha256": "2606ade50767da41ede20c513f6b5e0102a30c3ebbdb56cd1fdf5b7a34d9775f",
+      "previousSHA256": "e4e19be71489e01175811076f16062efb45ead034f32b79b6d139c6b2524e2b6"
     },
     {
       "target": "content/meshes/vehicles/manta_plane/manta_plane_wingflap_right.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_wingflap_right.mesh",
-      "sha256": "1613fe3d0db763f381f3b7b680fa470e00d0e5f99f24d395e7049b7f37701faf"
+      "sha256": "ce0bd4236e64a5a5d386e34299b1222a76b1aaa2a9c55f9ccf2f97a844cb2b80",
+      "previousSHA256": "1613fe3d0db763f381f3b7b680fa470e00d0e5f99f24d395e7049b7f37701faf"
     },
     {
       "target": "content/meshes/vehicles/manta_plane_broken/manta_plane_broken_backwheel.mesh",
@@ -385,112 +451,174 @@
     {
       "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_additive.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_additive.mesh",
-      "sha256": "662c909c034ec9a41421740c7db00cf56a79a78461e8ec5a0c473cd25a38f051"
+      "sha256": "e72daa7dbb34ccf36dd7c68a840dff07085c4565eae4de62f32e00fc6c3a0baa",
+      "previousSHA256": "662c909c034ec9a41421740c7db00cf56a79a78461e8ec5a0c473cd25a38f051"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_back_wheel.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_back_wheel.mesh",
-      "sha256": "314c968ab7f673d855b28d391c81cf481ae8d671d828c1504a3398f29058ed1d"
+      "sha256": "95c18ac01c8310cc867e89b54f49ca2f8f317ee40a77b844e30c178061ca4920",
+      "previousSHA256": "314c968ab7f673d855b28d391c81cf481ae8d671d828c1504a3398f29058ed1d"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_backwing_left.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_backwing_left.mesh",
-      "sha256": "f4f27bce99f5a4103a7adcec5a785b8ed43df5df18f9b485576f5792d659eb43"
+      "sha256": "9f9c6873e2f7f4489b0911c62640b4b7bce604d0d808f5f824749fb4f479c6ca",
+      "previousSHA256": "f4f27bce99f5a4103a7adcec5a785b8ed43df5df18f9b485576f5792d659eb43"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_backwing_right.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_backwing_right.mesh",
-      "sha256": "2fd9a7d76e2610f35ddf30d1186131e44e84136a34bc35a8f4811a2cec89b8ae"
+      "sha256": "84f7142ddfc2b2fd83c81f0acac0f0d27391cbae77b928e9c75e4312861d116a",
+      "previousSHA256": "2fd9a7d76e2610f35ddf30d1186131e44e84136a34bc35a8f4811a2cec89b8ae"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_base.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_base.mesh",
-      "sha256": "1658d0c127365a8d3f456c7ea3498477ee4b0390a8bd16fd9d8980128b23d420"
+      "sha256": "5659be6ef8cc68bea83a997f3d79e01ed4cd51fd5fe801d514545d15a173a790",
+      "previousSHA256": "1658d0c127365a8d3f456c7ea3498477ee4b0390a8bd16fd9d8980128b23d420"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_front_wheel.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_front_wheel.mesh",
-      "sha256": "41b1782809ca5c4227eaf3bd7b5cc2b507c6b80e4c2de9dc77b31a9ff8b069e9"
+      "sha256": "ad14a9bc81188c38adcb8989c483f85eecc51202f20dc519e2b41aa27613f6ba",
+      "previousSHA256": "41b1782809ca5c4227eaf3bd7b5cc2b507c6b80e4c2de9dc77b31a9ff8b069e9"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_landinggear_front.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_landinggear_front.mesh",
+      "sha256": "4b69d6684dde3a706e976acd6d9917db155972d84f1b261546ee1f8683286783"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_landinggear_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_landinggear_left.mesh",
+      "sha256": "f6d1f77646ebb9742a77c305d8821c90908de1037c24392830c84dc76a279e48"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_landinggear_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_landinggear_right.mesh",
+      "sha256": "dea9bf23e8453a1bcf7426198e74dee7ebff2843a99482cf5dba20bd8f998a85"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_rotorblades_blur_bottom.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_rotorblades_blur_bottom.mesh",
+      "sha256": "6c9fbe417ffb9003aa76b21f3d2d427bdd44912c52f46dd31367b66f8963af63"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_rotorblades_blur_top.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_rotorblades_blur_top.mesh",
+      "sha256": "bb38d49b8ab21af183755e2ab991160714e72b5ecac514ede418d357a013f6cf"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_rotorblades_bottom.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_rotorblades_bottom.mesh",
-      "sha256": "f2fe03b7e8a013106761d2de512b1a06840d18ee9da3e9b85fb4e9e45f48987a"
+      "sha256": "0e0875a584cd7d377d81345e9a5188f3bcdb2de50719b6832f74274ec5c383a4",
+      "previousSHA256": "f2fe03b7e8a013106761d2de512b1a06840d18ee9da3e9b85fb4e9e45f48987a"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_rotorblades_top.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_rotorblades_top.mesh",
-      "sha256": "8840b92306da42b35acc4b47d8ef038f9ffa3f5abbbfe1f4ef1ed3755e3e06c2"
+      "sha256": "f60ff6a80a41efa3b4305170ede74fb588866111d86a68388f3aee79b3158904",
+      "previousSHA256": "8840b92306da42b35acc4b47d8ef038f9ffa3f5abbbfe1f4ef1ed3755e3e06c2"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_turbine.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_turbine.mesh",
-      "sha256": "568d1fcbd7512cc29910cbbcf7ffb046d829eae88fa33a101a523c9fecdfa04f"
+      "sha256": "0e792f87ecd96caa5d693d78f5d74866acf3f8785f2aec5ede6aa52353862ff3",
+      "previousSHA256": "568d1fcbd7512cc29910cbbcf7ffb046d829eae88fa33a101a523c9fecdfa04f"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_back_wheel.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_back_wheel.mesh",
-      "sha256": "f29fd03e4eb382937e506a437c7b6f613d93913e7d6308107b8f6a6cdb3b0b13"
+      "sha256": "9f7608a9508d3250cced036dce541d91271b1f89831aa3215e5189fae0522a91",
+      "previousSHA256": "f29fd03e4eb382937e506a437c7b6f613d93913e7d6308107b8f6a6cdb3b0b13"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_backwing_left.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_backwing_left.mesh",
-      "sha256": "17d854b558024e3f06d3a075f49975ec76653429ac709c4808fa4bf2dc06e334"
+      "sha256": "e49857e071a7181f2314e7281addea1cce09a7b06fa387e96ea157aefef131b1",
+      "previousSHA256": "17d854b558024e3f06d3a075f49975ec76653429ac709c4808fa4bf2dc06e334"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_backwing_right.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_backwing_right.mesh",
-      "sha256": "ee2e0c566cbae6b4e136d7687b129045b8ebf4f1e676ac0bf8cec479d09ca702"
+      "sha256": "69e11bbd1385e6b62c5f6cd62d78b4d0b2db8ccf15ecdda619e999dfccc4ff98",
+      "previousSHA256": "ee2e0c566cbae6b4e136d7687b129045b8ebf4f1e676ac0bf8cec479d09ca702"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_base.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_base.mesh",
-      "sha256": "5605ed832c0d43308cdc8ff181d4db888970b8b9f118562f43afae4108cdd0bd"
+      "sha256": "80426dfc1a7a69c214bff0ab17a5e89ad4477de763de4dbeddab616ee678aa21",
+      "previousSHA256": "5605ed832c0d43308cdc8ff181d4db888970b8b9f118562f43afae4108cdd0bd"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_engine.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_engine.mesh",
-      "sha256": "6f92f0ce2c7809cb41dbcdb87f7addae037f47ecb36501ef10d12ad6952fc627"
+      "sha256": "0887f7e8e80a73b4d2174e87b0a532c172c8699e5ff038b0a09c22855f655d37",
+      "previousSHA256": "6f92f0ce2c7809cb41dbcdb87f7addae037f47ecb36501ef10d12ad6952fc627"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_front_wheel.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_front_wheel.mesh",
-      "sha256": "fe57be0aab062ce18fe099cd0c88be12170ba1bf759ced1b066b1ed8c9182000"
+      "sha256": "dfc668f61ce22d182df632a37b8014b0476fd5af9a8c0540dc60e408e8d74af7",
+      "previousSHA256": "fe57be0aab062ce18fe099cd0c88be12170ba1bf759ced1b066b1ed8c9182000"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_landing_gear_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_landing_gear_right.mesh",
+      "sha256": "4bc2366c95763f59bb7afc30f7260e167ad1aef52d74f5a6b45ccdde833f5570"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_landinggear_front.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_landinggear_front.mesh",
+      "sha256": "0453f1680c47c33e82799fe2e7f8168e8979ef449137d5f2231f5ebcfd7e1429"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_landinggear_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_landinggear_left.mesh",
+      "sha256": "9fd9053198790df3615f59adc29fce1b409141e71f6eb51bcd0d70411026166d"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_mid_body.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_mid_body.mesh",
-      "sha256": "8182c4434964e2727fe8d7ae23b8aef1e2eadbbec43183af0e758a7d26109849"
+      "sha256": "085ae8244e7783b36a23eab293d529483c8406ca283c2bd4e5faf57b6e9348aa",
+      "previousSHA256": "8182c4434964e2727fe8d7ae23b8aef1e2eadbbec43183af0e758a7d26109849"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_rotorblades_bottom.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_rotorblades_bottom.mesh",
-      "sha256": "b71975877bad46991880e26dfeaf6ada72f6768fe7340c343c08b48ed1a73b4b"
+      "sha256": "6a2bba84891003b3b38bb21f41014a10dd727f61965284576b5d7b74465a90af",
+      "previousSHA256": "b71975877bad46991880e26dfeaf6ada72f6768fe7340c343c08b48ed1a73b4b"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_rotorblades_top.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_rotorblades_top.mesh",
-      "sha256": "bd557636cc0fba27ea3e2846b6e97dcd0c94c2e7fd260fcc14f94c79eabb7901"
+      "sha256": "4e139cb71a285b136eb446c8325c556a9251e178915b7181cad8e6d9eb92b87d",
+      "previousSHA256": "bd557636cc0fba27ea3e2846b6e97dcd0c94c2e7fd260fcc14f94c79eabb7901"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_tail.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_tail.mesh",
-      "sha256": "64b152b2852e41a90d39c3d8c7bf987d5e7de69dc57fb69000f2233d1216eede"
+      "sha256": "3379965148c12cc626d079868c6646541c0044cd5c3a70602c7e5961e8932782",
+      "previousSHA256": "64b152b2852e41a90d39c3d8c7bf987d5e7de69dc57fb69000f2233d1216eede"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_turbine.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_turbine.mesh",
-      "sha256": "bf0408b8ab73b8f56ffc2049617dc20aa436d15a7bd40bd67fe138455dd2be24"
+      "sha256": "115adf5b767f118e8670c18d4a9035e552653d28d3b4d784217470344e543924",
+      "previousSHA256": "bf0408b8ab73b8f56ffc2049617dc20aa436d15a7bd40bd67fe138455dd2be24"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_wing_right.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_wing_right.mesh",
-      "sha256": "1a932b72c1cf052e9d57c0a0d822a7655c8ffacb7e6e9020ad103340dc410b7d"
+      "sha256": "c1553dee458f7970dced6fd8c1d3a63999c8649be9886dd9520d7edca2b3ff96",
+      "previousSHA256": "1a932b72c1cf052e9d57c0a0d822a7655c8ffacb7e6e9020ad103340dc410b7d"
     },
     {
       "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_wingleft.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_wingleft.mesh",
-      "sha256": "197822db6504e8a824e983359ec0ecba4c574c0ec23b304dc44b6ccc966fd9ea"
+      "sha256": "068ecfa097c9d74cb263fd3a7e42d17b3f89d6225e37132ae5550d9a6fccb0b0",
+      "previousSHA256": "197822db6504e8a824e983359ec0ecba4c574c0ec23b304dc44b6ccc966fd9ea"
     },
     {
       "target": "content/meshes/vehicles/small_plane/smallplane_backwheel.mesh",
@@ -610,12 +738,14 @@
     {
       "target": "content/meshes/vehicles/vehicle_lods/manta_plane_low.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/vehicle_lods/manta_plane_low.mesh",
-      "sha256": "e90a23567afba8bf1600b9690fbe84bcc31f0f8e0e865f098c852ee4ae660bba"
+      "sha256": "94c48a0fe5c7997f592a8bcf8fe81c6d585e3e10657680dac7560abf21a77c43",
+      "previousSHA256": "e90a23567afba8bf1600b9690fbe84bcc31f0f8e0e865f098c852ee4ae660bba"
     },
     {
       "target": "content/meshes/vehicles/vehicle_lods/smallhelicopter_base001.mesh",
       "source": "mods/NavalAirWing/content/meshes/vehicles/vehicle_lods/smallhelicopter_base001.mesh",
-      "sha256": "420230f5cf54bd8679a5b15ffdf977c1d1c0d026f92dec6a963e6db6ccdda1b0"
+      "sha256": "a6529675d0cde34aedc478d26803b8279d8e27a605a639e8bd738b1470672906",
+      "previousSHA256": "420230f5cf54bd8679a5b15ffdf977c1d1c0d026f92dec6a963e6db6ccdda1b0"
     },
     {
       "target": "content/meshes/vehicles/vehicle_lods/smallplane_base_low.mesh",
@@ -625,7 +755,8 @@
     {
       "target": "mod.xml",
       "source": "mods/NavalAirWing/mod.xml",
-      "sha256": "05a7314eb50bf9fa0156eefdadba3587175bb0bd320cce641a1cdf25ecaafa7f"
+      "sha256": "55c257828ead870b4899aabce2f0b0df33f9d2ae648492cca1e949946cb893f8",
+      "previousSHA256": "05a7314eb50bf9fa0156eefdadba3587175bb0bd320cce641a1cdf25ecaafa7f"
     },
     {
       "target": "thumbnail.png",
@@ -648,6 +779,357 @@
       "target": "ReShade.ini",
       "source": "effect/ReShade.ini",
       "sha256": "c92865c96f98557f6b89a5d8a355d3c6458ea30fbebc0ce4459a9ea89e335f98"
+    }
+  ],
+  "GroundForcesRU": [
+    {
+      "target": "content/meshes/vehicles/attachment_lods/15mm_cannon_low.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachment_lods/15mm_cannon_low.mesh",
+      "sha256": "f930087eb51d5f920f79e7dc63ff6f37c684b49737427444e41ff78fcb9d9354"
+    },
+    {
+      "target": "content/meshes/vehicles/attachment_lods/30mm_cannon_base_low.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachment_lods/30mm_cannon_base_low.mesh",
+      "sha256": "776c3cb101969cad5089a2df7f96e97655d771af422d3a41c2927929aa7bf40d"
+    },
+    {
+      "target": "content/meshes/vehicles/attachment_lods/40mm_cannon_low.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachment_lods/40mm_cannon_low.mesh",
+      "sha256": "56843eb90b6ddedf29919eb05567b9230981d8bea81a670b53759b734aba1cea"
+    },
+    {
+      "target": "content/meshes/vehicles/attachment_lods/artillery_attachment_low.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachment_lods/artillery_attachment_low.mesh",
+      "sha256": "9815ab5a7ace4bbeb3a24de8911dc4c0150d99e737bd0f8e2c07dfdfe80cced1"
+    },
+    {
+      "target": "content/meshes/vehicles/attachment_lods/battle_cannon_large_low.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachment_lods/battle_cannon_large_low.mesh",
+      "sha256": "cadf9a2515f85bb5baa3bb49f5fdbdf9421682f78ad4f4f3aa079f0fd92b2526"
+    },
+    {
+      "target": "content/meshes/vehicles/attachment_lods/main_battle_cannon_base_low.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachment_lods/main_battle_cannon_base_low.mesh",
+      "sha256": "d194488a7d3e36f58309e804b84ef236ad677167e3e367afe6e51d5a8375509a"
+    },
+    {
+      "target": "content/meshes/vehicles/attachment_lods/phalanx_gun_base_low.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachment_lods/phalanx_gun_base_low.mesh",
+      "sha256": "648ba2399cff443380191b9405a84b4368fb055d590f152c4b4a131076f02a5a"
+    },
+    {
+      "target": "content/meshes/vehicles/attachment_lods/surface_missile_launcher_low.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachment_lods/surface_missile_launcher_low.mesh",
+      "sha256": "8f2908b22d63b25b026e2ebabf5767f9ec72ffa019cd121386767c4dcb3fed98"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/15mm_cannon.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/15mm_cannon.mesh",
+      "sha256": "c78a95957b6543006688e104e3e5397059283f197bf3c01a7864e3fff59ed179"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/15mm_cannon_base.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/15mm_cannon_base.mesh",
+      "sha256": "10aa9e21e9040ff04adab20aee46d326f67ad8df75f293e7cc7410e2889647fd"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/15mm_cannon_base_top.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/15mm_cannon_base_top.mesh",
+      "sha256": "24b3d461cf576c1be851d882b5176871056d9ee5c91602d37f7b05898857c433"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/30mm_cannon.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/30mm_cannon.mesh",
+      "sha256": "cc913e749595d203e1ef8217932a6a38017d4655830adf13ab00622a293df689"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/30mm_cannon_base.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/30mm_cannon_base.mesh",
+      "sha256": "4ff3ad2f6ca2bf3d0650d02fca60bc6901875682e67998181d09955019b850b2"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/30mm_cannon_stand.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/30mm_cannon_stand.mesh",
+      "sha256": "debb8a4158c1ba408875c0939c187539fb540ca4abb4887eada87ef15ef277e8"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/40mm_cannon.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/40mm_cannon.mesh",
+      "sha256": "d40c4ad6ef738c6419b865e950977029a2c0b2ef336a029fd6d162d1c87b547e"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/40mm_cannon_base.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/40mm_cannon_base.mesh",
+      "sha256": "a85a9e483c5f063287c00ecb492ee73b284e941a0815b711f12317ba8bd5e0bb"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/40mm_cannon_base_top.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/40mm_cannon_base_top.mesh",
+      "sha256": "1d8918e06bbc6b75c374b2fad1524544654507d0738094d919bdc9837511e6ef"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/artillery_attachment.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/artillery_attachment.mesh",
+      "sha256": "cda37c79128ad093893cfae289590c3a29b39e98f7a48a62737ff00bdd3a55e0"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/artillery_attachment_camera.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/artillery_attachment_camera.mesh",
+      "sha256": "11a1ded05654218167709afef2874f24b253d3741d1da33edcb2267f9129e5e3"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/artillery_attachment_cannon.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/artillery_attachment_cannon.mesh",
+      "sha256": "a747833bb689b8a703837250a0ecd25b06e77d821fe4e01cb62c51efc6cf8699"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/artillery_attachment_stand.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/artillery_attachment_stand.mesh",
+      "sha256": "626597eb992a584e901b6cc9d922d1fb94a941382fcb962fbfefd17b959cfee4"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/battle_cannon_large.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/battle_cannon_large.mesh",
+      "sha256": "e11badf67191cfefccb854b4c442b61ba35cb16b916da928190b6ca05dae8e39"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/battle_cannon_large_base.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/battle_cannon_large_base.mesh",
+      "sha256": "6ee5bd128d91a766def68b46da3be2e0d8355a17d0b7ab3b9d1feaaa904d77cf"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/main_battle_cannon.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/main_battle_cannon.mesh",
+      "sha256": "c6c5c62646e7c70fd86b1cff8b347f9ab255abcf7be80e6e051e63b397630fe7"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/main_battle_cannon_base.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/main_battle_cannon_base.mesh",
+      "sha256": "4ad9c54a3e5555a0e746dd2d954824c1a43b0afc81a7041a3763cccdf62ea7f2"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/main_battle_cannon_stand.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/main_battle_cannon_stand.mesh",
+      "sha256": "02f59ebeebe3c782a1e5f42592d6896ac458519861153cdea40c324327e2fe11"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/phalanx_gun_base.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/phalanx_gun_base.mesh",
+      "sha256": "b3387e9b9e53f6e88349c633caecde045703a3a7795180e82d18c353d24ef1da"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/phalanx_gun_end.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/phalanx_gun_end.mesh",
+      "sha256": "9e18c38874d8edfe8ebc7ac5b60e5a273ae81901ba58f8f57635ef2c258b2eae"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/phalanx_gun_stand.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/phalanx_gun_stand.mesh",
+      "sha256": "3358c698be357ffcfe195340ea9a3e43f0c20ddf7f9d3cd2e358f1be3db49f67"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/phalanx_gun_top.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/phalanx_gun_top.mesh",
+      "sha256": "4424833271150c46a6e04674648afc734783d3bd06278aefc6b463043d66829d"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/surface_missile_launcher.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/surface_missile_launcher.mesh",
+      "sha256": "e6eab7635721ddf6a4428f0c78938cef2e23034b73560eff0449fa31b0284bd2"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/surface_missile_launcher_stand.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/attachments/surface_missile_launcher_stand.mesh",
+      "sha256": "eaacc9f6101589a08ef2be5363ff9d79be61a4a16482b85fdd3103cd02fcfe17"
+    },
+    {
+      "target": "content/meshes/vehicles/boston_dog/boston_dog_body.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/boston_dog/boston_dog_body.mesh",
+      "sha256": "ee239c628517c8b688ae736f30f822ca3393323392868a589c59568ec83f6f9d"
+    },
+    {
+      "target": "content/meshes/vehicles/boston_dog/boston_dog_leg_bottom.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/boston_dog/boston_dog_leg_bottom.mesh",
+      "sha256": "1cb82ec4cc58ca6766f5dea9f967480257e3c49d977699c6d831807c12f23b9d"
+    },
+    {
+      "target": "content/meshes/vehicles/boston_dog/boston_dog_leg_top_left.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/boston_dog/boston_dog_leg_top_left.mesh",
+      "sha256": "a1d2bef4961e13922e263e05f166ceb4b4d1c543e6571cac10a14f36753c1201"
+    },
+    {
+      "target": "content/meshes/vehicles/boston_dog/boston_dog_leg_top_right.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/boston_dog/boston_dog_leg_top_right.mesh",
+      "sha256": "94583054d10704e769e749b74e9a6296f9476c78a90df5caf5a9da7aa1e8353e"
+    },
+    {
+      "target": "content/meshes/vehicles/chassis/frame.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/chassis/frame.mesh",
+      "sha256": "efd6a80a8f5db8eb25929e9c222b0632e8ea0450e3d049b7facea0ae5861035b"
+    },
+    {
+      "target": "content/meshes/vehicles/chassis/smallcar_additive.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/chassis/smallcar_additive.mesh",
+      "sha256": "572e1f8b96d9cd9a95f3b7e4d845c177d90157f30f54e6e626fe00cecab43e89"
+    },
+    {
+      "target": "content/meshes/vehicles/chassis/tyre.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/chassis/tyre.mesh",
+      "sha256": "9a8cbb9982a2ad1ca9de791f91dcf00f6768c053817afe0a32e402ca9fdb281b"
+    },
+    {
+      "target": "content/meshes/vehicles/deployable_droid/deployable_droid_base.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/deployable_droid/deployable_droid_base.mesh",
+      "sha256": "f0f7decce83416deb848d40c210187c704d8ebfbdf8b2e277347987b1db190fc"
+    },
+    {
+      "target": "content/meshes/vehicles/deployable_droid/deployable_droid_gun.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/deployable_droid/deployable_droid_gun.mesh",
+      "sha256": "c81b40c108172cd6778c61cc68b39c6823897050665df17cedf69e8904d72ceb"
+    },
+    {
+      "target": "content/meshes/vehicles/deployable_droid/deployable_droid_leg_bottom.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/deployable_droid/deployable_droid_leg_bottom.mesh",
+      "sha256": "deb2618ea7aea286b1e06ef94fea5ceb8ad93e29b838c8153ead6ae41e4db2af"
+    },
+    {
+      "target": "content/meshes/vehicles/deployable_droid/deployable_droid_leg_left.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/deployable_droid/deployable_droid_leg_left.mesh",
+      "sha256": "e69d24153ee7edbf46db17a855ea616a88e1bdb10f6918d9e3443c5fdc8debdf"
+    },
+    {
+      "target": "content/meshes/vehicles/deployable_droid/deployable_droid_leg_right.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/deployable_droid/deployable_droid_leg_right.mesh",
+      "sha256": "7d65be0e9bbeaa4998a0187ce3f1a1d31cf843c83f6f6b57dfa90e11fdc164fd"
+    },
+    {
+      "target": "content/meshes/vehicles/deployable_droid/deployable_droid_pivot.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/deployable_droid/deployable_droid_pivot.mesh",
+      "sha256": "1afe21e9c8b1dba2d51b67d3eeb305b76a513f73e15384a715d6babff78e75b1"
+    },
+    {
+      "target": "content/meshes/vehicles/largecar/largecar__additive.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/largecar/largecar__additive.mesh",
+      "sha256": "01eefc969da220c43253b9bb50269e35ef748610ff3210a5bdff06b23b92d503"
+    },
+    {
+      "target": "content/meshes/vehicles/largecar/largecar_body_ru7.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/largecar/largecar_body_ru7.mesh",
+      "sha256": "1b78f06c5e0ff110978def4d59ef048dd6a04b0bed8e5ffc531e9576455deae7"
+    },
+    {
+      "target": "content/meshes/vehicles/largecar/largecar_tyre.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/largecar/largecar_tyre.mesh",
+      "sha256": "ade7fd2ffc595b1e67b81fbf2fbf67b90afe897dd51f74597fc731649676297c"
+    },
+    {
+      "target": "content/meshes/vehicles/mule_car/mule.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/mule_car/mule.mesh",
+      "sha256": "a345bb9027c66c54d14bd2449fd6fc31f669638fcbd04d53716b282de96b2ef9"
+    },
+    {
+      "target": "content/meshes/vehicles/mule_car/mule_lights_additive_ru7.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/mule_car/mule_lights_additive_ru7.mesh",
+      "sha256": "2fb0b3011e74f8fef9a9aba3e4e674ba09effd588b226928969df1904c85fd7a"
+    },
+    {
+      "target": "content/meshes/vehicles/mule_car/mule_tyre.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/mule_car/mule_tyre.mesh",
+      "sha256": "91207d4c83bf546a56d68f936716549ec334e1292cd062c1f204c6d01c90d8da"
+    },
+    {
+      "target": "content/meshes/vehicles/stationary_turret_base.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/stationary_turret_base.mesh",
+      "sha256": "b86641bfeb9a8f9d59fe9cc6d13cd53f3e7546d72752a7cfdb193f6b4a857675"
+    },
+    {
+      "target": "content/meshes/vehicles/tank/tank_additive.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/tank/tank_additive.mesh",
+      "sha256": "125b9fe620ec9e7b73ad842a685996f41bf807208be33e0aca1436a1c679d6c3"
+    },
+    {
+      "target": "content/meshes/vehicles/tank/tank_body.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/tank/tank_body.mesh",
+      "sha256": "01db31f8c2deb9fac2d981ef4617edc42c5bd37925d5937993d92211de92655b"
+    },
+    {
+      "target": "content/meshes/vehicles/tank/tank_large_gear.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/tank/tank_large_gear.mesh",
+      "sha256": "4f0ca9c7954193906334d1cf63095b64746d12e5dfe40f309d807650982b4307"
+    },
+    {
+      "target": "content/meshes/vehicles/tank/tank_mid_gear.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/tank/tank_mid_gear.mesh",
+      "sha256": "ffbd4ccfdecf881b14acd7d24253831d8693cb611ecd277d1e28e984cdb1ca1c"
+    },
+    {
+      "target": "content/meshes/vehicles/tank/tank_track.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/tank/tank_track.mesh",
+      "sha256": "ca94b4f7e56415ebf4d8097060ccce1cbe15e4543bebcce541eadafd3a03b1b4"
+    },
+    {
+      "target": "content/meshes/vehicles/vehicle_lods/deployable_droid_lod.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/vehicle_lods/deployable_droid_lod.mesh",
+      "sha256": "3e174adf79c590a7880b1531321be69ee3a30302ed2a132b3796e627fdb16879"
+    },
+    {
+      "target": "content/meshes/vehicles/vehicle_lods/largecar_body_low.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/vehicle_lods/largecar_body_low.mesh",
+      "sha256": "f6ed5eff6ec41477207ce07022500d98eb56b2f409dd0377d01e612390b33fb1"
+    },
+    {
+      "target": "content/meshes/vehicles/vehicle_lods/mule_low.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/vehicle_lods/mule_low.mesh",
+      "sha256": "9a434a8fc72c6258f8a8f69748ff8161cecf5c2dbcd44c85cd77057c49d332b4"
+    },
+    {
+      "target": "content/meshes/vehicles/vehicle_lods/smallcar_body_low.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/vehicle_lods/smallcar_body_low.mesh",
+      "sha256": "8e3efa8470b710136b094bcf2292ebfda67f6e3af0e1a71e119ed1f2f59de82d"
+    },
+    {
+      "target": "content/meshes/vehicles/vehicle_lods/stationary_turret_base_low.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/vehicle_lods/stationary_turret_base_low.mesh",
+      "sha256": "3fd682cd750ef507f3c3c8d057ec858dccbb73ffc94887150a1c0c7c7aa22130"
+    },
+    {
+      "target": "content/meshes/vehicles/vehicle_lods/tank_body_low.mesh",
+      "source": "mods/GroundForcesRU/content/meshes/vehicles/vehicle_lods/tank_body_low.mesh",
+      "sha256": "039222875378aa6b8028b2ec6a1828fcf0645ed72f17b600cef2396efd395081"
+    },
+    {
+      "target": "mod.xml",
+      "source": "mods/GroundForcesRU/mod.xml",
+      "sha256": "2b25a0d037d357a40208daf2b039e67ac8bb2eeb861d28f508615a46ce3f5579"
+    }
+  ],
+  "Su33Pylons": [
+    {
+      "target": "content/scripts/library_custom_7.lua",
+      "source": "mods/Su33Pylons/content/scripts/library_custom_7.lua",
+      "sha256": "0dfa18a1a1a003dcfbd608a78fa0eb1300cf59c4286d9f82b91dda2fb75c837e"
+    },
+    {
+      "target": "mod.xml",
+      "source": "mods/Su33Pylons/mod.xml",
+      "sha256": "806f56c16d419966faab9dc3356476ab4c054fd6b07d9dcaf7080f0ee60b917e"
+    }
+  ],
+  "RevolutionWhiteHot": [
+    {
+      "target": "content/scripts/library_custom_8.lua",
+      "source": "mods/RevolutionWhiteHot/content/scripts/library_custom_8.lua",
+      "sha256": "c24bb85f6eb6dcda396f1306553ed57a718b7d7317056a619ea3cd974031ddfb"
+    },
+    {
+      "target": "mod.xml",
+      "source": "mods/RevolutionWhiteHot/mod.xml",
+      "sha256": "6d04d194c8c02d02d65ed876aefbd7878eea5bbc54f99297427eb441307feaa6"
+    },
+    {
+      "target": "thumbnail.png",
+      "source": "mods/RevolutionWhiteHot/thumbnail.png",
+      "sha256": "cbc363cc8cc299fe48db909c11ab68fa7f9e57b0a4a76666c65554157e034678"
     }
   ]
 }

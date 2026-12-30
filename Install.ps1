@@ -1,10 +1,11 @@
 ﻿#requires -Version 5.1
 [CmdletBinding()]
 param(
-    [ValidateSet('Both','Air','Thermal')][string]$Mode,
+    [ValidateSet('Both','Air','Thermal','Vehicles','Ground')][string]$Mode,
     [string]$GameDir,
     [string]$SetupPath,
     [switch]$VerifyOnly,
+    [switch]$KeepRevolutionSlots,
     [switch]$NoActivate
 )
 $ErrorActionPreference = 'Stop'
@@ -21,6 +22,9 @@ $folders = [Collections.Generic.List[string]]::new()
 $written = [Collections.Generic.List[string]]::new()
 $enabled = [Collections.Generic.List[string]]::new()
 $destinations = @{}
+$updates = [Collections.Generic.List[object]]::new()
+$profileFiles = @{}
+$revolution = $null
 $token = [Guid]::NewGuid().ToString('N')
 
 function Get-CC2Hash([byte[]]$Data) {
@@ -59,11 +63,28 @@ function Assert-CC2Closed {
         $_.ProcessName -ne 'dedicated_server' -or $_.Path -eq "$GameDir\dedicated_server.exe"
     }) { throw 'Сначала закройте Carrier Command 2 и её локальный сервер.' }
 }
-function Get-CC2PatchedAsset($Part) {
-    $file = Get-CC2File "$GameDir\rom_0" $Part.path
+function Get-CC2Revolution {
+    if (![IO.File]::Exists($config)) { return }
+    $xml = [Xml.XmlDocument]::new()
+    $xml.XmlResolver=$null
+    $xml.Load($config)
+    if ($xml.DocumentType) { throw 'Неизвестный формат mods.xml.' }
+    $found = @()
+    foreach ($entry in $xml.SelectNodes('/data/active_mod_folders/path')) {
+        $path=$entry.GetAttribute('value').Replace('/','\').TrimEnd('\')
+        if ($path -match '^[A-Za-z]:\\.+\\1489630\\3460002110$') {
+            if (![IO.Directory]::Exists("$path\content")) { throw 'В списке активных модов есть Revolution, но его папка недоступна.' }
+            $found += $path
+        }
+    }
+    if ($found.Count -gt 1) { throw 'Найдены несколько активных копий Revolution.' }
+    if ($found.Count -eq 1) { return $found[0] }
+}
+function Get-CC2PatchedAsset($Part,[string]$SourceRoot="$GameDir\rom_0") {
+    $file = Get-CC2File $SourceRoot $Part.path
     $data = [IO.File]::ReadAllBytes($file)
     if ((Get-CC2Hash $data) -ne $Part.inputSHA256) {
-        throw "Другая версия ресурса $file. Нужна чистая совместимая установка CC2 v1.5.20."
+        throw "Другая версия ресурса $file. Проверьте версию CC2 v1.5.20 и, если включён, Revolution 1.7-1."
     }
     $buf = [IO.MemoryStream]::new()
     try {
@@ -114,13 +135,20 @@ function Get-CC2ReShade {
     if ((Get-CC2Hash $engine) -ne $dllHash) { throw 'Контрольная сумма ReShade32.dll не совпала.' }
     return ,$engine
 }
-function Add-CC2File([string]$File,[byte[]]$Data,[string]$Hash) {
+function Add-CC2File([string]$File,[byte[]]$Data,[string]$Hash,[string]$Previous) {
     if ($destinations.ContainsKey($File)) { throw "Повторный путь $File" }
     $destinations[$File]=$true
     if ($null -ne $Data -and (Get-CC2Hash $Data) -ne $Hash) { throw "Ошибка проверки комплекта — $File" }
-    if ([IO.File]::Exists($File) -and (Get-CC2Hash ([IO.File]::ReadAllBytes($File))) -eq $Hash) { return }
-    if (Test-Path -LiteralPath $File) { throw "Обнаружена другая версия. Не перезаписываю $File. См. README.md." }
-    $plan.Add([pscustomobject]@{File=$File; Data=$Data; Hash=$Hash})
+    $old=$null
+    if ([IO.File]::Exists($File)) {
+        $current=Get-CC2Hash ([IO.File]::ReadAllBytes($File))
+        if ($current -eq $Hash) { return }
+        if ($Previous -and $current -eq $Previous -and $File.StartsWith("$modRoot\NavalAirWing\",[StringComparison]::OrdinalIgnoreCase)) {
+            $old=$current
+        }
+    }
+    if (!$old -and (Test-Path -LiteralPath $File)) { throw "Обнаружена другая версия. Не перезаписываю $File. См. README.md." }
+    $plan.Add([pscustomobject]@{File=$File; Data=$Data; Hash=$Hash; Old=$old})
 }
 function Get-CC2Config {
     $doc = [Xml.XmlDocument]::new()
@@ -135,14 +163,23 @@ function Get-CC2Config {
     if (!$node) { $node=$doc.DocumentElement.AppendChild($doc.CreateElement('active_mod_folders')) }
     $changed = $false
     $paths = @($node.SelectNodes('path'))
+    $revNode = $null
+    if ($revolution) {
+        $revNode = $paths | Where-Object { $_.GetAttribute('value').Replace('/','\').TrimEnd('\') -eq $revolution } | Select-Object -First 1
+        if (!$revNode) { throw 'Список модов изменился во время проверки.' }
+    }
     foreach ($name in $enabled) {
         $native = $env:APPDATA.TrimEnd('\','/') + '/Carrier Command 2/mods/' + $name
         $same = @($paths | Where-Object { $_.GetAttribute('value').Replace('/','\').TrimEnd('\') -eq "$modRoot\$name" })
-        if ($same.Count -eq 1 -and $same[0].GetAttribute('value') -ceq $native) { continue }
+        $priority = $revNode -and $name -in @('GroundForcesRU','NavalAirWing')
+        if ($same.Count -eq 1 -and $same[0].GetAttribute('value') -ceq $native) {
+            if (!$priority -or [array]::IndexOf($paths,$same[0]) -lt [array]::IndexOf($paths,$revNode)) { continue }
+        }
         foreach ($old in $same) { [void]$node.RemoveChild($old) }
         $add=$doc.CreateElement('path')
         $add.SetAttribute('value',$native)
-        [void]$node.AppendChild($add)
+        if ($priority) { [void]$node.InsertBefore($add,$revNode) }
+        else { [void]$node.AppendChild($add) }
         $changed = $true
     }
     foreach ($item in $paths) {
@@ -153,6 +190,7 @@ function Get-CC2Config {
             if ($other -eq "$modRoot\$name") { continue }
             foreach ($file in $destinations.Keys) {
                 if ($file.StartsWith($prefix,[StringComparison]::OrdinalIgnoreCase) -and [IO.File]::Exists("$other\content\"+$file.Substring($prefix.Length))) {
+                    if ($other -eq $revolution -and $profileFiles.ContainsKey($file)) { continue }
                     throw "Пересечение с активным модом $other — $file. Выберите моды вручную или устраните конфликт."
                 }
             }
@@ -181,24 +219,54 @@ function Write-CC2File($Item) {
     try {
         try { $stream.Write($Item.Data,0,$Item.Data.Length) } finally { $stream.Dispose() }
         if ((Get-CC2Hash ([IO.File]::ReadAllBytes($tmp))) -ne $Item.Hash) { throw "Ошибка записи $file" }
-        [IO.File]::Move($tmp,$file)
-        $written.Add($file)
+        if ($Item.Old) {
+            if ((Get-CC2Hash ([IO.File]::ReadAllBytes($file))) -ne $Item.Old) { throw "Файл изменился во время установки — $file" }
+            $saved = "$profileRoot\backup-cc2-$token\" + $file.Substring($modRoot.Length+1)
+            New-CC2Folder ([IO.Path]::GetDirectoryName($saved))
+            [IO.File]::Replace($tmp,$file,$saved)
+            $updates.Add([pscustomobject]@{File=$file; Backup=$saved; Hash=$Item.Hash})
+        } else {
+            [IO.File]::Move($tmp,$file)
+            $written.Add($file)
+        }
     } finally { if ([IO.File]::Exists($tmp)) { [IO.File]::Delete($tmp) } }
 }
 
 if (!$Mode) {
-    Write-Host 'Carrier Command 2 | 1 — оба мода   2 — только авиация   3 — только тепловизор'
-    Write-Host 'Для тепловизора добавляется стандартный ReShade с reshade.me в каталог игры.'
-    $choice=Read-Host 'Введите 1, 2 или 3. Для отмены нажмите Enter'
-    switch ($choice) { '1' { $Mode='Both' } '2' { $Mode='Air' } '3' { $Mode='Thermal' } default { return } }
+    Write-Host 'Carrier Command 2  |  V7 beta'
+    Write-Host '1 — весь комплект     2 — авиация     3 — тепловизор'
+    Write-Host '4 — наземная техника   5 — авиация и наземная техника'
+    Write-Host 'White Hot использует Lua при активном Revolution, в обычной игре добавляется ReShade с reshade.me.'
+    $choice=Read-Host 'Выберите 1–5. Для отмены нажмите Enter'
+    switch ($choice) { '1' { $Mode='Both' } '2' { $Mode='Air' } '3' { $Mode='Thermal' } '4' { $Mode='Ground' } '5' { $Mode='Vehicles' } default { return } }
 }
-if ($Mode -ne 'Air') { $enabled.Add('WhiteHot') }
-if ($Mode -ne 'Thermal') { $enabled.Add('NavalAirWing') }
+if ($Mode -in 'Both','Thermal') { $enabled.Add('WhiteHot') }
+if ($Mode -in 'Both','Vehicles','Air') { $enabled.Add('NavalAirWing') }
+if ($Mode -in 'Both','Vehicles','Ground') { $enabled.Add('GroundForcesRU') }
 if (!$GameDir) { $GameDir=Find-CC2Game }
 if (!$GameDir -and !$VerifyOnly) { $GameDir=(Read-Host 'Папка с carrier_command.exe').Trim(' ','"') }
 if (!(Test-CC2Game $GameDir)) { throw 'Игра не найдена. Укажите -GameDir с путём к папке Carrier Command 2.' }
 $GameDir=(Resolve-Path -LiteralPath $GameDir).Path
-Write-Host "Carrier Command 2 — $GameDir"
+$profileName='Standard'
+$sourceRoot="$GameDir\rom_0"
+$revolution=Get-CC2Revolution
+if ($revolution) {
+    $profileName='Revolution'
+    if ($enabled.Contains('WhiteHot')) {
+        $slot8="$GameDir\rom_0\scripts\library_custom_8.lua"
+        if (![IO.File]::Exists($slot8) -or ([IO.FileInfo]$slot8).Length -ne 0) { throw 'Недоступен пустой слот Lua 8. См. README.md.' }
+        [void]$enabled.Remove('WhiteHot')
+        $enabled.Add('RevolutionWhiteHot')
+    }
+    $sourceRoot="$revolution\content"
+    if ($enabled.Contains('NavalAirWing') -and !$KeepRevolutionSlots) {
+        $slot="$GameDir\rom_0\scripts\library_custom_7.lua"
+        if (![IO.File]::Exists($slot) -or ([IO.FileInfo]$slot).Length -ne 0) { throw 'Недоступен пустой слот Lua 7. См. README.md.' }
+        $enabled.Add('Su33Pylons')
+    }
+}
+$profileParts=[IO.File]::ReadAllText("$root\patches\$profileName.json") | ConvertFrom-Json
+Write-Host "Carrier Command 2 — $GameDir ($profileName)"
 Write-Host "Выбрано — $($enabled -join ', ')"
 if (!$VerifyOnly) { Assert-CC2Closed }
 $catalog=([IO.File]::ReadAllText("$root\manifest.json") | ConvertFrom-Json)
@@ -206,17 +274,27 @@ foreach ($name in $enabled) {
     $base="$modRoot\$name"
     $files=$catalog.$name
     $parts=([IO.File]::ReadAllText("$root\patches\$name.json") | ConvertFrom-Json)
-    $expected=if ($name -eq 'NavalAirWing') { 127 } else { 6 }
-    if (($files.Count + $parts.Count) -ne $expected) { throw "Неполный комплект $name" }
+    $expected=@{NavalAirWing=159;GroundForcesRU=67;WhiteHot=6;Su33Pylons=2;RevolutionWhiteHot=3}[$name]
+    if ($revolution -and $name -eq 'GroundForcesRU') { $expected=66 }
+    $adapt=@()
+    if ($name -in 'NavalAirWing','GroundForcesRU') { $adapt=@($profileParts.$name) }
+    if (($files.Count + $parts.Count + $adapt.Count) -ne $expected) { throw "Неполный комплект $name" }
     foreach ($item in $files) {
-        if ($item.target -notin @('mod.xml','thumbnail.png') -and $item.target -notmatch '^content/meshes/.+\.mesh$') { throw 'Неизвестный тип файла.' }
+        if (!($name -eq 'RevolutionWhiteHot' -and $item.target -eq 'content/scripts/library_custom_8.lua') -and !($name -eq 'Su33Pylons' -and $item.target -eq 'content/scripts/library_custom_7.lua') -and $item.target -notin @('mod.xml','thumbnail.png') -and $item.target -notmatch '^content/meshes/.+\.mesh$') { throw 'Неизвестный тип файла.' }
         $bytes=[IO.File]::ReadAllBytes((Get-CC2File $root $item.source))
-        Add-CC2File (Get-CC2File $base $item.target) $bytes $item.sha256
+        Add-CC2File (Get-CC2File $base $item.target) $bytes $item.sha256 $item.previousSHA256
     }
     foreach ($part in $parts) {
         if ($part.path -notmatch '^(game_objects|locale|textures|shaders)/.+\.(xml|csv|txtr|glsl)$') { throw 'Неизвестный тип ресурса.' }
         $bytes=Get-CC2PatchedAsset $part
         Add-CC2File (Get-CC2File "$base\content" $part.path) $bytes $part.outputSHA256
+    }
+    foreach ($part in $adapt) {
+        if ($part.path -notmatch '^game_objects/vehicle_chassis_(wing_heavy|rotor_small|wheel_small|wheel_medium|wheel_mule)\.xml$') { throw 'Неизвестное шасси.' }
+        $bytes=Get-CC2PatchedAsset $part $sourceRoot
+        $target=Get-CC2File "$base\content" $part.path
+        $profileFiles[$target]=$true
+        Add-CC2File $target $bytes $part.outputSHA256
     }
     if ([IO.Directory]::Exists($base)) {
         foreach ($f in [IO.Directory]::EnumerateFiles($base,'*',[IO.SearchOption]::AllDirectories)) {
@@ -250,7 +328,7 @@ if ($engineEntry) {
     if (!$VerifyOnly -or $SetupPath) { $engineEntry.Data=Get-CC2ReShade }
     else { Write-Host 'Проверка без сети. При установке будет загружен стандартный ReShade 6.9.1.' }
 }
-Write-Host "Новых файлов — $($plan.Count). Изменение mods.xml — $($null -ne $newConfig)."
+Write-Host "Файлов к записи — $($plan.Count). Изменение mods.xml — $($null -ne $newConfig)."
 if ($VerifyOnly) { Write-Host 'Проверка завершена. Запись отключена.'; return }
 Assert-CC2Closed
 try {
@@ -271,6 +349,14 @@ try {
     }
 } catch {
     $problem=$_
+    for ($i=$updates.Count-1; $i -ge 0; $i--) {
+        $item=$updates[$i]
+        try {
+            if ((Get-CC2Hash ([IO.File]::ReadAllBytes($item.File))) -eq $item.Hash) {
+                [IO.File]::Replace($item.Backup,$item.File,"$($item.Backup).failed")
+            } else { Write-Warning "Файл изменили во время установки. Копия — $($item.Backup)" }
+        } catch { Write-Warning "Ошибка восстановления. Копия — $($item.Backup)" }
+    }
     for ($i=$written.Count-1; $i -ge 0; $i--) {
         try { [IO.File]::Delete($written[$i]) } catch { Write-Warning $_ }
     }
@@ -279,6 +365,9 @@ try {
     }
     throw $problem
 }
+if ($updates.Count) { Write-Host "Копии обновлённых файлов V2 — $profileRoot\backup-cc2-$token" }
 Write-Host 'Готово. Запустите игру и проверьте переключатели в разделе Игра → Моды.'
 if ($NoActivate) { Write-Host 'Включите выбранные моды вручную и перезапустите игру.' }
 if ($enabled.Contains('WhiteHot')) { Write-Host 'Короткое нажатие Alt переключает режим WHOT.' }
+
+if ($enabled.Contains('RevolutionWhiteHot')) { Write-Host 'White Hot для Revolution включается двумя быстрыми нажатиями Tab в камере.' }
