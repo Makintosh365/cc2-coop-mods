@@ -1,0 +1,79 @@
+[
+  {
+    "path": "shaders/hard_surface_explosion.glsl",
+    "inputSHA256": "cb8efd659c320d79269f2b56e770a4fbdc524e70842900cce58b18ea32889012",
+    "outputSHA256": "b932089b40e242b8525a2356b31aca99b3667610a0ca1d2dfa987c96019cf1a4",
+    "encoding": "utf8",
+    "edits": [
+      [
+        1270,
+        0,
+        "uniform mat4 mat_proj;\r\n\r\n"
+      ],
+      [
+        1862,
+        1,
+        "\r\n    // Encode the material in normal length only for perspective views.\r\n    // Keep view depth, coverage and diffuse data intact. A unit normal from\r\n    // ordinary geometry cannot acquire this length by interpolation.\r\n    if (abs(mat_proj[2][3]) > 0.5)\r\n    {\r\n        vec3 n = gnormal_out.xyz;\r\n        float n2 = dot(n, n);\r\n        gnormal_out.xyz = n2 > 0.00001\r\n            ? n * (1.25 * inversesqrt(n2))\r\n            : vec3(0.0, 0.0, 1.25);\r\n    }\r\n}\r\n"
+      ]
+    ]
+  },
+  {
+    "path": "shaders/hard_surface_paint_dirt.glsl",
+    "inputSHA256": "13062a717bf0863c22fdcc54d5f3ba31af8c1ee35381519c595d89edf0d77e5d",
+    "outputSHA256": "d75eeb1207076140feecf39f5e70785c04ceee1242a89f7b167a05c9b420041d",
+    "encoding": "utf8",
+    "edits": [
+      [
+        903,
+        0,
+        "\r\nuniform mat4 mat_proj;\r\n"
+      ],
+      [
+        2582,
+        1,
+        "\r\n    // Encode the material in normal length only for perspective views.\r\n    // Keep view depth, coverage and diffuse data intact. A unit normal from\r\n    // ordinary geometry cannot acquire this length by interpolation.\r\n    if (abs(mat_proj[2][3]) > 0.5)\r\n    {\r\n        vec3 n = gnormal_out.xyz;\r\n        float n2 = dot(n, n);\r\n        gnormal_out.xyz = n2 > 0.00001\r\n            ? n * (1.125 * inversesqrt(n2))\r\n            : vec3(0.0, 0.0, 1.125);\r\n    }\r\n}\r\n"
+      ]
+    ]
+  },
+  {
+    "path": "shaders/main_light.glsl",
+    "inputSHA256": "5a72cda978afc597b764964dbc9a6a2161d64a718b2eaf464ee8562ffde71f46",
+    "outputSHA256": "d411dd63bccdbd7f7daa6c68851aa8c869bb3bf73ad458d3380b1f3eedee1e53",
+    "encoding": "utf8",
+    "edits": [
+      [
+        141,
+        0,
+        "\r\nvec3 wh_grid(vec3 c)\r\n{\r\n    vec3 scale = exp2(floor(log2(max(c, vec3(0.00006103515625)))));\r\n    vec3 units = (c / scale - 1.0) * 16.0;\r\n    vec3 fraction = vec3(0.25, 0.75, 0.5);\r\n    units = clamp(floor(units - fraction + 0.5), 0.0, 15.0) + fraction;\r\n    return scale * (1.0 + units * 0.0625);\r\n}\r\n"
+      ],
+      [
+        5052,
+        0,
+        "    float wh_len = length(normal.xyz);\r\n    bool wh_hot = (abs(wh_len - 1.125) < 0.019 || abs(wh_len - 1.25) < 0.019);\r\n    if (wh_hot) normal.xyz /= wh_len;\r\n"
+      ],
+      [
+        7135,
+        39,
+        "\t// Do not change visibility, depth testing or shadows.\r\n    // Both friendly and hostile painted surfaces receive the same marker.\r\n    color_out = wh_hot ? vec4(wh_grid(result_color), 0.6875) : vec4(result_color, 1.0);\r\n"
+      ]
+    ]
+  },
+  {
+    "path": "shaders/post.glsl",
+    "inputSHA256": "113c098fd597aee3f7277688f33b71ded2a877e47c714bf4a1a85c9aa3459611",
+    "outputSHA256": "1b600a57c1162c5ed5f06a49d025db14135ac43e72f016fa191a743d6f8a751e",
+    "encoding": "utf8",
+    "edits": [
+      [
+        141,
+        0,
+        "\r\nvec3 wh_grid(vec3 c)\r\n{\r\n    vec3 scale = exp2(floor(log2(max(c, vec3(0.00006103515625)))));\r\n    vec3 units = (c / scale - 1.0) * 16.0;\r\n    vec3 fraction = vec3(0.25, 0.75, 0.5);\r\n    units = clamp(floor(units - fraction + 0.5), 0.0, 15.0) + fraction;\r\n    return scale * (1.0 + units * 0.0625);\r\n}\r\n\r\n// White Hot: reserve one RGB residue for the thermal channel. No depth\r\n// texture is needed by the screen effect. An ordinary pixel at this same\r\n// residue is moved by one blue level to prevent false positives.\r\nvec3 wh_code(float x)\r\n{\r\n    float lane = mod(floor(x), 4.0);\r\n    return lane < 1.0 ? vec3(1,3,2) : lane < 2.0 ? vec3(2,1,3) :\r\n           lane < 3.0 ? vec3(3,2,1) : vec3(1,2,3);\r\n}\r\n"
+      ],
+      [
+        10396,
+        39,
+        "\tivec2 sz = textureSize(texture_source, 0);\r\n    ivec2 at = clamp(ivec2(sample_coord * vec2(sz)), ivec2(0), sz-1);\r\n    vec4 raw = texelFetch(texture_source, at, 0);\r\n    bool hot = abs(raw.a - 0.6875) < 0.0005;\r\n    // The RGB fallback only matches exact quantized light samples.\r\n    if (!hot && all(greaterThan(raw.rgb, vec3(0.00006))))\r\n        hot = all(equal(wh_grid(raw.rgb), raw.rgb));\r\n\r\n    vec3 code = wh_code(gl_FragCoord.x);\r\n    vec3 q = floor(clamp(result_color, 0.0, 1.0) * 255.0 + 0.5);\r\n    if (hot)\r\n    {\r\n        q = clamp(floor((q-code) * 0.25 + 0.5), 0.0, 63.0) * 4.0 + code;\r\n        result_color = q / 255.0;\r\n    }\r\n    else if (all(equal(mod(q, 4.0), code)))\r\n    {\r\n        result_color.b = (q.b - 1.0) / 255.0;\r\n    }\r\n    color_out = vec4(result_color, 1.0);\r\n"
+      ]
+    ]
+  }
+]

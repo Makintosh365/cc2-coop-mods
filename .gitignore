@@ -1,0 +1,15 @@
+*.exe
+*.dll
+*.log
+*.bak
+*.zip
+*.tmp
+*.obj
+*.pyc
+*.glsl
+*.txtr
+localization.csv
+mods.xml
+backups/
+rom_0/
+.vscode/

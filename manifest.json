@@ -1,0 +1,653 @@
+{
+  "WhiteHot": [
+    {
+      "target": "mod.xml",
+      "source": "mods/WhiteHot/mod.xml",
+      "sha256": "9ac30d741b31177aa49a256ea055f21bf312e339a12812a815bd4c48195218c7"
+    },
+    {
+      "target": "thumbnail.png",
+      "source": "mods/WhiteHot/thumbnail.png",
+      "sha256": "cbc363cc8cc299fe48db909c11ab68fa7f9e57b0a4a76666c65554157e034678"
+    }
+  ],
+  "NavalAirWing": [
+    {
+      "target": "content/meshes/map/vehicle_wireframe/carrier_map_largehelicopter.mesh",
+      "source": "mods/NavalAirWing/content/meshes/map/vehicle_wireframe/carrier_map_largehelicopter.mesh",
+      "sha256": "cdfa791527818763be08c3db73ed9e465d975871f9a8bdc0334ece6786eb411e"
+    },
+    {
+      "target": "content/meshes/map/vehicle_wireframe/carrier_map_manta.mesh",
+      "source": "mods/NavalAirWing/content/meshes/map/vehicle_wireframe/carrier_map_manta.mesh",
+      "sha256": "044d9e21ec5cbc622d8cbfa91111d81a560c1466363a59072a9d2ac8ba43ee4e"
+    },
+    {
+      "target": "content/meshes/map/vehicle_wireframe/carrier_map_smallhelicopter.mesh",
+      "source": "mods/NavalAirWing/content/meshes/map/vehicle_wireframe/carrier_map_smallhelicopter.mesh",
+      "sha256": "33c6088a582a1a479f38110cfb80fc140f102f45dbf0798983ee90c5e90d7a0f"
+    },
+    {
+      "target": "content/meshes/map/vehicle_wireframe/carrier_map_smallplane.mesh",
+      "source": "mods/NavalAirWing/content/meshes/map/vehicle_wireframe/carrier_map_smallplane.mesh",
+      "sha256": "ad238396c3466d59ec87eb5cf2cb0959cef2fb3428e5c7c56bbe3ce8f38c3a36"
+    },
+    {
+      "target": "content/meshes/projectiles/projectiles/bomb_1.mesh",
+      "source": "mods/NavalAirWing/content/meshes/projectiles/projectiles/bomb_1.mesh",
+      "sha256": "9884c857efab1c3501f7509a22ebe61899b49cb82d39b8992ceabc4ee6304490"
+    },
+    {
+      "target": "content/meshes/projectiles/projectiles/bomb_2.mesh",
+      "source": "mods/NavalAirWing/content/meshes/projectiles/projectiles/bomb_2.mesh",
+      "sha256": "ef8b6ae4be0757eea11939c7be7dcaddba477f926d8c60a9de0a6a911f4fafdd"
+    },
+    {
+      "target": "content/meshes/projectiles/projectiles/bomb_3.mesh",
+      "source": "mods/NavalAirWing/content/meshes/projectiles/projectiles/bomb_3.mesh",
+      "sha256": "c497a6c2936a8972edab2d50fa7e013971da6f7c25a6ca3b4c376872e6a0ece1"
+    },
+    {
+      "target": "content/meshes/projectiles/projectiles/bomb_4.mesh",
+      "source": "mods/NavalAirWing/content/meshes/projectiles/projectiles/bomb_4.mesh",
+      "sha256": "81ed9db64eb4926ffce328f01533a9cdcc3d44817bf50218e16728f05bd1a649"
+    },
+    {
+      "target": "content/meshes/projectiles/projectiles/decoy_torpedo.mesh",
+      "source": "mods/NavalAirWing/content/meshes/projectiles/projectiles/decoy_torpedo.mesh",
+      "sha256": "4bbd708cf02cf7e74f661a700b7215248ac508c16436bcd2ec4fafc790bf94a7"
+    },
+    {
+      "target": "content/meshes/projectiles/projectiles/missile_1.mesh",
+      "source": "mods/NavalAirWing/content/meshes/projectiles/projectiles/missile_1.mesh",
+      "sha256": "6413e2d57fcfcffe69974bd0b7ddbdeeabd956426caade65ce35ac20da959c84"
+    },
+    {
+      "target": "content/meshes/projectiles/projectiles/missile_2.mesh",
+      "source": "mods/NavalAirWing/content/meshes/projectiles/projectiles/missile_2.mesh",
+      "sha256": "d7110bcb20b9da0f1a2ec7910e2f1f4f45e9e90ccec8c82223d2ef039a499e0f"
+    },
+    {
+      "target": "content/meshes/projectiles/projectiles/missile_3.mesh",
+      "source": "mods/NavalAirWing/content/meshes/projectiles/projectiles/missile_3.mesh",
+      "sha256": "0d05a56bf99419ef9e9bc09366951d4e1ae0383c37bc74585e98e2916e63c68b"
+    },
+    {
+      "target": "content/meshes/projectiles/projectiles/missile_4.mesh",
+      "source": "mods/NavalAirWing/content/meshes/projectiles/projectiles/missile_4.mesh",
+      "sha256": "03e2f7963b401118b63d5ce6ada203bb9232067ed8e1d5d789a128bcb58dbde9"
+    },
+    {
+      "target": "content/meshes/projectiles/projectiles/noisemaker.mesh",
+      "source": "mods/NavalAirWing/content/meshes/projectiles/projectiles/noisemaker.mesh",
+      "sha256": "3b5c7c370d1b258e23ca604d7ef52bdca97059fa0b0786fb0732ad9230852d2d"
+    },
+    {
+      "target": "content/meshes/projectiles/projectiles/rocket.mesh",
+      "source": "mods/NavalAirWing/content/meshes/projectiles/projectiles/rocket.mesh",
+      "sha256": "2404c96d0ad8b0bbda0be41e9ed4e0175aeb1e0938427f89122e3c77ad577cfd"
+    },
+    {
+      "target": "content/meshes/projectiles/projectiles/sonar_buoy.mesh",
+      "source": "mods/NavalAirWing/content/meshes/projectiles/projectiles/sonar_buoy.mesh",
+      "sha256": "34bca1ed520350d16892a301b155a3a736a5be3b09da70b0aa0cd629af36ab41"
+    },
+    {
+      "target": "content/meshes/projectiles/projectiles/torpedo.mesh",
+      "source": "mods/NavalAirWing/content/meshes/projectiles/projectiles/torpedo.mesh",
+      "sha256": "db384c84f7fd56a7d56d5b564a18d13fc859b1ca0f5978f24a3eb6ee26660101"
+    },
+    {
+      "target": "content/meshes/vehicles/attachment_lods/air_based_radar_low.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/attachment_lods/air_based_radar_low.mesh",
+      "sha256": "16c21d5f8f53109c914f624b244c810db7c4b61eb53b27531d079379aef7d37b"
+    },
+    {
+      "target": "content/meshes/vehicles/attachment_lods/air_fuel_tank_low.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/attachment_lods/air_fuel_tank_low.mesh",
+      "sha256": "2d56694031dcfab9370dd052ca9bd82fcf358071065557df11d19049862c51be"
+    },
+    {
+      "target": "content/meshes/vehicles/attachment_lods/plane_camera_base_low.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/attachment_lods/plane_camera_base_low.mesh",
+      "sha256": "1f5ba4e935e9d08d028a9c05d37c77f53a149ac35783fa3bcc4f87694de8d764"
+    },
+    {
+      "target": "content/meshes/vehicles/attachment_lods/plane_turret_low.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/attachment_lods/plane_turret_low.mesh",
+      "sha256": "48fe72b5591f272fe3467fa79f7811b396e8290bd4afd35fc3eb19d1a1f8c9a4"
+    },
+    {
+      "target": "content/meshes/vehicles/attachment_lods/rocket_pod_low.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/attachment_lods/rocket_pod_low.mesh",
+      "sha256": "de0a59bb3f6b963a8706fa4a3e897433bc6274171a37ea69fef53b5443b500db"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/air_based_radar.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/attachments/air_based_radar.mesh",
+      "sha256": "17e4ed2c52c912d2dd03bbe3697f195a59dd07c6fd0777615d983312bc415330"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/air_fuel_tank.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/attachments/air_fuel_tank.mesh",
+      "sha256": "2ea7c060da5e1e17e47669d75a622b074262601de62d6a7a47303b03b21152c5"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/air_fuel_tank_holder.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/attachments/air_fuel_tank_holder.mesh",
+      "sha256": "f6022c9573670a2b61b6681454d62fcd9d61d90fc08cf9237ce5d89fa3347c6b"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/plane_camera.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/attachments/plane_camera.mesh",
+      "sha256": "4b7907ec0ab02a7df680be7180fab862ba710e60313983800e7923b02f4f6277"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/plane_camera_base.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/attachments/plane_camera_base.mesh",
+      "sha256": "2024b3684187bc022d50cc5323dfc2b2a742b162e81b8dc67d743afe0e118039"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/plane_turret.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/attachments/plane_turret.mesh",
+      "sha256": "87e4f50ab481b982938d9109710fe3817f365dcc4e1e0c0bfb599c0e667f2995"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/plane_turret_end.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/attachments/plane_turret_end.mesh",
+      "sha256": "4f889194e8cca328079cac75cc9443420072b86ce1551ed663acd995dd6bb10d"
+    },
+    {
+      "target": "content/meshes/vehicles/attachments/rocket_pod.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/attachments/rocket_pod.mesh",
+      "sha256": "b10a0200c3365c3173974d5bc99a0437c73a95b38813007eae47ed45444e1b57"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter/largehelicopter_backwing_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter/largehelicopter_backwing_left.mesh",
+      "sha256": "3b7c71297067a99aaf4f040706a898320df27515b9468818ccf03a19cbac88e2"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter/largehelicopter_backwing_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter/largehelicopter_backwing_right.mesh",
+      "sha256": "f4de94bf0b23c2d8bbd230144b2c62cda95ecf7820771668df52a2ef15dfff3f"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter/largehelicopter_base.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter/largehelicopter_base.mesh",
+      "sha256": "babe4aa20a50268a714c51f44a8a264bdb33d8e2654bc0522d3088a6106ff037"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter/largehelicopter_engine_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter/largehelicopter_engine_left.mesh",
+      "sha256": "10af1af6ca12626834debb247b33546995aa409fe1c10ac42e1b0c75eba5e0b6"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter/largehelicopter_engine_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter/largehelicopter_engine_right.mesh",
+      "sha256": "2d39bfbe97708b57b529a4ee6b44b60748b3aedcb06f940d6b6b38c841f0e243"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter/largehelicopter_engine_wheels.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter/largehelicopter_engine_wheels.mesh",
+      "sha256": "2b23de2d346bce802017aa54841a8454a2de2d174c760bb3226be7ee0dc3e07e"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter/largehelicopter_frontwing_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter/largehelicopter_frontwing_left.mesh",
+      "sha256": "3ea699c58087d62becfaf6cc31e87e2e2ae3b993c7abf7ba8c0a0004fb2d44ff"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter/largehelicopter_frontwing_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter/largehelicopter_frontwing_right.mesh",
+      "sha256": "222522da300bfa3df2f9fb0810a45f97c84474d6093f7d2fbca7675bdf489d39"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter/largehelicopter_propellerplane_midspin_bottom.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter/largehelicopter_propellerplane_midspin_bottom.mesh",
+      "sha256": "ec3115c44e5e75f0f3313ee75dfcc209859895b8576b78dc31264154de54e299"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter/largehelicopter_rotor_blades_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter/largehelicopter_rotor_blades_right.mesh",
+      "sha256": "b70371c9efc34aa77744cfaab903d63bb09502760397db12f540350f725c9099"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter/largehelicopter_rotor_blades_right001.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter/largehelicopter_rotor_blades_right001.mesh",
+      "sha256": "640337265c905ea5abe69f79609c20052322d0c910dbdad7d39786b2313ada13"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter/largehelicopter_rotor_blades_top_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter/largehelicopter_rotor_blades_top_right.mesh",
+      "sha256": "7bd18430b0ee6c5801d3ebe089e3bb7096e75203a2bfdf4b846530b0a63529a7"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter/largehelicopter_rotor_blades_top_right001.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter/largehelicopter_rotor_blades_top_right001.mesh",
+      "sha256": "3a89fd015e7f0f0b1ef76cbf9424812acf1b8921979f6e19db002407b8d74af5"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_backwing_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_backwing_left.mesh",
+      "sha256": "89edfb60ca9c86004993b1369dbb2e8a88d16f84f05ee15ee0d3c105112b1a93"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_backwing_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_backwing_right.mesh",
+      "sha256": "f2bfa9ba96c1b924b8e59ec9983db6481457be98ce3ae6eae1f21bb7eb7860f8"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_base.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_base.mesh",
+      "sha256": "cee2774620a930cbd5255ab59047d657212c5fb9c785d09b3c3846bc24fd0822"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_engine_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_engine_left.mesh",
+      "sha256": "aa43eb98952ae02ab72158d14d1ca583789fbd982473115ee494945aff5878a4"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_engine_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_engine_right.mesh",
+      "sha256": "048632db220cc86626fb38f03b7bc6446b596eb65e49c50097fb57a4bced91dd"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_engine_wheels.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_engine_wheels.mesh",
+      "sha256": "05928600b7c0a762f8da3a709f7c32ada8fbd027ec61a9817c732a2e30b20f5c"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_front.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_front.mesh",
+      "sha256": "4d9c45d4866e678eeab1524506847f5d7b9eb5b1467a24fa3f90858c1ae0daf9"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_frontwing_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_frontwing_left.mesh",
+      "sha256": "1b9480d6d641bd5ef415c6426b6e899e9561c07aa9f7d38f12cec5d3e79675af"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_frontwing_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_frontwing_right.mesh",
+      "sha256": "3a78118512fd386c80ecbae78c90158317dcdd4aa1c287169a998d17c7b137e6"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_rotor_blades_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_rotor_blades_left.mesh",
+      "sha256": "1af092d77c6f495fe41e494138fc6138e1a1e5d94c86adc42d7e091e4443b65b"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_rotor_blades_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_rotor_blades_right.mesh",
+      "sha256": "87403f8300d94a95c6c115521736c8963826774e8bc313cf03e9c27df7e3dd6b"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_rotor_blades_top_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_rotor_blades_top_left.mesh",
+      "sha256": "03315df110d1ad98be1fabcb5c076c9ada6e262c135f82d2f86e790c7dcb808a"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_rotor_blades_top_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_rotor_blades_top_right.mesh",
+      "sha256": "fca21395067d0b97cc2d651225ca69a4d98f4201952b697e877c6624fe7bb111"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_tail.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_tail.mesh",
+      "sha256": "070b267d1c3b69904c3ba3c71dc45063051a383da73b2b898327174ccb362568"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_tail_back.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_tail_back.mesh",
+      "sha256": "5d804185c1d1016a1fe8d77d0e6c9026c9155c1bb2ea992e4e4dd9823573613c"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_tail_part.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_tail_part.mesh",
+      "sha256": "426dd0a75657c82deb27605bc83ff67df16f6b61f295b34970d40b35b89c478c"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_wing_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_wing_left.mesh",
+      "sha256": "2142d79d2abf09d2ad16e281605c34c517b14ed863e92f66912af52b29984e89"
+    },
+    {
+      "target": "content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_wing_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/largehelicopter_broken/largehelicopter_broken_wing_right.mesh",
+      "sha256": "95fd4a37dea55aa50fdfe5b3bd3fe1f7ba07341a6327f53d1a4cc4af65573f40"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane/manta_plane_backwheel.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_backwheel.mesh",
+      "sha256": "4717af842d60312ad9da1fa491c12c58919f765e6f96b3b2304b78ad7d9f47d7"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane/manta_plane_base.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_base.mesh",
+      "sha256": "47aa028807c587ef0a1dc79a3b19301981d74d0d397c1d6b64de7079a6d85f5a"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane/manta_plane_frontwheel.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_frontwheel.mesh",
+      "sha256": "cd76d4cbfc79faf889498c1fe69041d0b70576d6c389100a05915a10bc1a746e"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane/manta_plane_wingflap_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_wingflap_left.mesh",
+      "sha256": "e4e19be71489e01175811076f16062efb45ead034f32b79b6d139c6b2524e2b6"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane/manta_plane_wingflap_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane/manta_plane_wingflap_right.mesh",
+      "sha256": "1613fe3d0db763f381f3b7b680fa470e00d0e5f99f24d395e7049b7f37701faf"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane_broken/manta_plane_broken_backwheel.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane_broken/manta_plane_broken_backwheel.mesh",
+      "sha256": "4903b4d510c55a3cdaa366f1259ac0e184761c22637f5813c84bb72d4c41a61e"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane_broken/manta_plane_broken_base.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane_broken/manta_plane_broken_base.mesh",
+      "sha256": "db919805858855ed988d46c33eebad5b8d62dd24585d97c5e9ff449940f3ea7b"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane_broken/manta_plane_broken_engine.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane_broken/manta_plane_broken_engine.mesh",
+      "sha256": "9a4d8787ab1529dd1eff67e94f50aab4904a06c22c33dd202523a9ac2ea42023"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane_broken/manta_plane_broken_frontwheel.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane_broken/manta_plane_broken_frontwheel.mesh",
+      "sha256": "e47ae4c707ea61ff4c69dc224f32bf775b50b547ecf1dcea960fa5a1420e2e8f"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane_broken/manta_plane_broken_wing_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane_broken/manta_plane_broken_wing_left.mesh",
+      "sha256": "0aebbe902a6fb47c8e04f450d85caa2c2aa1e5fe1f7d6bc33f95180d902ad221"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane_broken/manta_plane_broken_wing_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane_broken/manta_plane_broken_wing_right.mesh",
+      "sha256": "eaee62df163b3b96a04499c4015b9be45aac3b25df1f6638725cdcf63d1fe3e1"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane_broken/manta_plane_broken_wingflap_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane_broken/manta_plane_broken_wingflap_left.mesh",
+      "sha256": "8b4e327063e7abf0fe57d178956c7bf0a01cef368b0a55b50508080d916c0f79"
+    },
+    {
+      "target": "content/meshes/vehicles/manta_plane_broken/manta_plane_broken_wingflap_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/manta_plane_broken/manta_plane_broken_wingflap_right.mesh",
+      "sha256": "8cd807ff4832101d1b561db91c649ab2da043af79148988ff7703a9659dee96d"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_additive.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_additive.mesh",
+      "sha256": "662c909c034ec9a41421740c7db00cf56a79a78461e8ec5a0c473cd25a38f051"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_back_wheel.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_back_wheel.mesh",
+      "sha256": "314c968ab7f673d855b28d391c81cf481ae8d671d828c1504a3398f29058ed1d"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_backwing_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_backwing_left.mesh",
+      "sha256": "f4f27bce99f5a4103a7adcec5a785b8ed43df5df18f9b485576f5792d659eb43"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_backwing_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_backwing_right.mesh",
+      "sha256": "2fd9a7d76e2610f35ddf30d1186131e44e84136a34bc35a8f4811a2cec89b8ae"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_base.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_base.mesh",
+      "sha256": "1658d0c127365a8d3f456c7ea3498477ee4b0390a8bd16fd9d8980128b23d420"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_front_wheel.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_front_wheel.mesh",
+      "sha256": "41b1782809ca5c4227eaf3bd7b5cc2b507c6b80e4c2de9dc77b31a9ff8b069e9"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_rotorblades_bottom.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_rotorblades_bottom.mesh",
+      "sha256": "f2fe03b7e8a013106761d2de512b1a06840d18ee9da3e9b85fb4e9e45f48987a"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_rotorblades_top.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_rotorblades_top.mesh",
+      "sha256": "8840b92306da42b35acc4b47d8ef038f9ffa3f5abbbfe1f4ef1ed3755e3e06c2"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter/smallhelicopter_turbine.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter/smallhelicopter_turbine.mesh",
+      "sha256": "568d1fcbd7512cc29910cbbcf7ffb046d829eae88fa33a101a523c9fecdfa04f"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_back_wheel.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_back_wheel.mesh",
+      "sha256": "f29fd03e4eb382937e506a437c7b6f613d93913e7d6308107b8f6a6cdb3b0b13"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_backwing_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_backwing_left.mesh",
+      "sha256": "17d854b558024e3f06d3a075f49975ec76653429ac709c4808fa4bf2dc06e334"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_backwing_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_backwing_right.mesh",
+      "sha256": "ee2e0c566cbae6b4e136d7687b129045b8ebf4f1e676ac0bf8cec479d09ca702"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_base.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_base.mesh",
+      "sha256": "5605ed832c0d43308cdc8ff181d4db888970b8b9f118562f43afae4108cdd0bd"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_engine.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_engine.mesh",
+      "sha256": "6f92f0ce2c7809cb41dbcdb87f7addae037f47ecb36501ef10d12ad6952fc627"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_front_wheel.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_front_wheel.mesh",
+      "sha256": "fe57be0aab062ce18fe099cd0c88be12170ba1bf759ced1b066b1ed8c9182000"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_mid_body.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_mid_body.mesh",
+      "sha256": "8182c4434964e2727fe8d7ae23b8aef1e2eadbbec43183af0e758a7d26109849"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_rotorblades_bottom.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_rotorblades_bottom.mesh",
+      "sha256": "b71975877bad46991880e26dfeaf6ada72f6768fe7340c343c08b48ed1a73b4b"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_rotorblades_top.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_rotorblades_top.mesh",
+      "sha256": "bd557636cc0fba27ea3e2846b6e97dcd0c94c2e7fd260fcc14f94c79eabb7901"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_tail.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_tail.mesh",
+      "sha256": "64b152b2852e41a90d39c3d8c7bf987d5e7de69dc57fb69000f2233d1216eede"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_turbine.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_turbine.mesh",
+      "sha256": "bf0408b8ab73b8f56ffc2049617dc20aa436d15a7bd40bd67fe138455dd2be24"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_wing_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_wing_right.mesh",
+      "sha256": "1a932b72c1cf052e9d57c0a0d822a7655c8ffacb7e6e9020ad103340dc410b7d"
+    },
+    {
+      "target": "content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_wingleft.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_helicopter_broken/smallhelicopter_broken_wingleft.mesh",
+      "sha256": "197822db6504e8a824e983359ec0ecba4c574c0ec23b304dc44b6ccc966fd9ea"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane/smallplane_backwheel.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_backwheel.mesh",
+      "sha256": "fe401335c095c609aae61005b9219c88519ace13beec3b546a5a4a0fc924b961"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane/smallplane_base.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_base.mesh",
+      "sha256": "b4abac368484a40b658d2b6f52de9d4796f47d59ada2ef9976b70584717eee64"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane/smallplane_frontwheel.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_frontwheel.mesh",
+      "sha256": "3b107e981e84e59438f5c125c76551a41fddd7013e57bfca39275d4dd42e744c"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane/smallplane_propeller.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_propeller.mesh",
+      "sha256": "c3af4a73af5f90faa1b5415deb42dcce3c52bcd2bd66a2db1458e5e7e1c17753"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane/smallplane_wingflap_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_wingflap_left.mesh",
+      "sha256": "c5f80823e1e38eb8f6d2cb04dfe6acbfce1c4ad95ece7faa7b18741d01970c69"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane/smallplane_wingflap_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_wingflap_right.mesh",
+      "sha256": "cc85f85870f5b95ac064d9d52baf79bce141f985e49c0dd2a22fcc844bf2500c"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane/smallplane_wingflapback_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_wingflapback_left.mesh",
+      "sha256": "328260fbea6bc33824639f459cdd2b2d677ae440c25f8d8ee7ea67583181fa95"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane/smallplane_wingflapback_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane/smallplane_wingflapback_right.mesh",
+      "sha256": "b682df928754c62b5604276f115b28c0180ab52dcde4b0a61d137f5509e372e7"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_backwheel.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_backwheel.mesh",
+      "sha256": "f1ce10e40fe0ccd342f647c79fd15f7f0ba20ddb57d8396847b8abd796c5e64f"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_base.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_base.mesh",
+      "sha256": "3617eae30f04241556c9c45c322343f6d6939b4ae4ecac4e761e95f09d575eb8"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_base_back.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_base_back.mesh",
+      "sha256": "9f9d6e2c4084ee5f1d7abd3bd157e4e68f524bcb1ff0cebe9f55ee49fc3a8379"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_front.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_front.mesh",
+      "sha256": "5796b1ef9c4f2d857e09ecf002e612fc96b9062f511ce79f5511a6a493fcbd34"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_frontwheel.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_frontwheel.mesh",
+      "sha256": "3796cbd63cd4546144586c3b1ec599099faace23f2a393eaba068f2954b908e0"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_propeller.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_propeller.mesh",
+      "sha256": "e5b80c2889909c3359d2bb803469a2d0ea8e0b5582a9743fc2acb302b9548cca"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_tail.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_tail.mesh",
+      "sha256": "6f816e5000e70eca5a7c723929bb59c8e81a99df2335a5e70865f6546a7e6f04"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_wing_end.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_wing_end.mesh",
+      "sha256": "492480023f8641379dc2d015a0ad548f01744e9771f4f5f3f8cad69b96e4c943"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_wing_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_wing_left.mesh",
+      "sha256": "0985a82ad0c60a0aadaf4bb1426e8beb58a19c427199ee09074510e2fa5d8e8e"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_wing_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_wing_right.mesh",
+      "sha256": "da245721e6632ff0710240e6c9a758fbd0f70d80a479b94e3d2d1cb7d60e5498"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_wingflap_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_wingflap_left.mesh",
+      "sha256": "278f8964792dc44b0650d818a1bfb3649a9c4dd1d5c0e1d7ba7eccdf717d1db3"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_wingflap_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_wingflap_right.mesh",
+      "sha256": "c42a5840dbe85c2928a6fbdddb30d866553f2a4f131a62e1f4d1ba3618887f91"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_wingflapback_left.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_wingflapback_left.mesh",
+      "sha256": "c9cfe912d7f78f791a22d8d015f3082ce5fa164fc27c44b5aa0ca3d2367d9ee7"
+    },
+    {
+      "target": "content/meshes/vehicles/small_plane_broken/smallplane_broken_wingflapback_right.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/small_plane_broken/smallplane_broken_wingflapback_right.mesh",
+      "sha256": "86157d4dd73bca2475733935d3a71ccbb2a6b2b73bd74fd8197f4034e198c81f"
+    },
+    {
+      "target": "content/meshes/vehicles/vehicle_lods/largehelicopter_base_low.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/vehicle_lods/largehelicopter_base_low.mesh",
+      "sha256": "601c6e0805ce51d88fb46b96b4e309cb1528aed0f625d31f95c718126a1954d2"
+    },
+    {
+      "target": "content/meshes/vehicles/vehicle_lods/manta_plane_low.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/vehicle_lods/manta_plane_low.mesh",
+      "sha256": "e90a23567afba8bf1600b9690fbe84bcc31f0f8e0e865f098c852ee4ae660bba"
+    },
+    {
+      "target": "content/meshes/vehicles/vehicle_lods/smallhelicopter_base001.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/vehicle_lods/smallhelicopter_base001.mesh",
+      "sha256": "420230f5cf54bd8679a5b15ffdf977c1d1c0d026f92dec6a963e6db6ccdda1b0"
+    },
+    {
+      "target": "content/meshes/vehicles/vehicle_lods/smallplane_base_low.mesh",
+      "source": "mods/NavalAirWing/content/meshes/vehicles/vehicle_lods/smallplane_base_low.mesh",
+      "sha256": "951efaa31768d6669a37c798640b28b7d7ea3222f340f885e91c5025e545ffae"
+    },
+    {
+      "target": "mod.xml",
+      "source": "mods/NavalAirWing/mod.xml",
+      "sha256": "05a7314eb50bf9fa0156eefdadba3587175bb0bd320cce641a1cdf25ecaafa7f"
+    },
+    {
+      "target": "thumbnail.png",
+      "source": "mods/NavalAirWing/thumbnail.png",
+      "sha256": "818756bc66179aab385fccf7a45f9942a0078680572869f5e043bdad5558e31c"
+    }
+  ],
+  "ReShade": [
+    {
+      "target": "WhiteHotFX/WhiteHot.fx",
+      "source": "effect/WhiteHotFX/WhiteHot.fx",
+      "sha256": "43b3a8657e9ba2606b81500cc5f2f72a09d40633f365dd3c64090a10fba4b245"
+    },
+    {
+      "target": "WhiteHotFX/WhiteHot.ini",
+      "source": "effect/WhiteHotFX/WhiteHot.ini",
+      "sha256": "f1de74ff457725cfbf5cda9d9dc928993deaeb755e29878644a1d58d21204f68"
+    },
+    {
+      "target": "ReShade.ini",
+      "source": "effect/ReShade.ini",
+      "sha256": "c92865c96f98557f6b89a5d8a355d3c6458ea30fbebc0ce4459a9ea89e335f98"
+    }
+  ]
+}
