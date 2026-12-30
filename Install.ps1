@@ -6,6 +6,7 @@ param(
     [string]$SetupPath,
     [switch]$VerifyOnly,
     [switch]$KeepRevolutionSlots,
+    [switch]$BindAlt,
     [switch]$NoActivate
 )
 $ErrorActionPreference = 'Stop'
@@ -143,7 +144,10 @@ function Add-CC2File([string]$File,[byte[]]$Data,[string]$Hash,[string]$Previous
     if ([IO.File]::Exists($File)) {
         $current=Get-CC2Hash ([IO.File]::ReadAllBytes($File))
         if ($current -eq $Hash) { return }
-        if ($Previous -and $current -eq $Previous -and $File.StartsWith("$modRoot\NavalAirWing\",[StringComparison]::OrdinalIgnoreCase)) {
+        if ($Previous -and $current -eq $Previous -and (
+            $File.StartsWith("$modRoot\NavalAirWing\",[StringComparison]::OrdinalIgnoreCase) -or
+            $File.StartsWith("$modRoot\RevolutionWhiteHot\",[StringComparison]::OrdinalIgnoreCase)
+        )) {
             $old=$current
         }
     }
@@ -232,7 +236,8 @@ function Write-CC2File($Item) {
     } finally { if ([IO.File]::Exists($tmp)) { [IO.File]::Delete($tmp) } }
 }
 
-if (!$Mode) {
+$interactive = !$Mode
+if ($interactive) {
     Write-Host 'Carrier Command 2  |  V7 beta'
     Write-Host '1 — весь комплект     2 — авиация     3 — тепловизор'
     Write-Host '4 — наземная техника   5 — авиация и наземная техника'
@@ -321,6 +326,25 @@ if ($enabled.Contains('WhiteHot')) {
     }
     Add-CC2File "$GameDir\opengl32.dll" $null $dllHash
 }
+if ($enabled.Contains('RevolutionWhiteHot')) {
+    $bindings=Join-Path $profileRoot 'keybindings.xml'
+    # Keyboard settings are local. Never replace an existing bindings file.
+    if (Test-Path -LiteralPath $bindings) {
+        Write-Host 'Существующие настройки клавиатуры сохраняются. Для одного нажатия Alt назначьте его на карту техники в игре.'
+    } else {
+        $useAlt = $BindAlt.IsPresent
+        if ($interactive -and !$useAlt -and !$VerifyOnly -and !$NoActivate) {
+            Write-Host 'Карта техники по умолчанию открывается по Tab, тепловизор по двойному Tab.'
+            Write-Host 'Можно назначить левый Alt вместо Tab. В прицеле один Alt переключит WHOT, двойной откроет карту.'
+            $useAlt = (Read-Host 'Введите 1 для левого Alt или нажмите Enter, чтобы оставить Tab') -eq '1'
+        }
+        if ($useAlt) {
+            $keys=$utf.GetBytes('<data version="1"><keyboard><input_43 key="342" pointer="3"/></keyboard></data>')
+            Add-CC2File $bindings $keys (Get-CC2Hash $keys)
+            Write-Host 'В план добавлена привязка карты техники к левому Alt.'
+        }
+    }
+}
 $priorBytes=$null
 $newConfig=Get-CC2Config
 $engineEntry=$plan | Where-Object { $_.File -eq "$GameDir\opengl32.dll" }
@@ -365,9 +389,11 @@ try {
     }
     throw $problem
 }
-if ($updates.Count) { Write-Host "Копии обновлённых файлов V2 — $profileRoot\backup-cc2-$token" }
+if ($updates.Count) { Write-Host "Копии обновлённых файлов — $profileRoot\backup-cc2-$token" }
 Write-Host 'Готово. Запустите игру и проверьте переключатели в разделе Игра → Моды.'
 if ($NoActivate) { Write-Host 'Включите выбранные моды вручную и перезапустите игру.' }
 if ($enabled.Contains('WhiteHot')) { Write-Host 'Короткое нажатие Alt переключает режим WHOT.' }
 
-if ($enabled.Contains('RevolutionWhiteHot')) { Write-Host 'White Hot для Revolution включается двумя быстрыми нажатиями Tab в камере.' }
+if ($enabled.Contains('RevolutionWhiteHot')) {
+    Write-Host 'В камере с картой на Alt нажмите Alt один раз для WHOT, дважды для карты. Со стандартной картой на Tab нажмите Tab дважды для WHOT.'
+}

@@ -140,42 +140,93 @@ do
                    d == id.attachment_hardpoint_missile_aa or d == id.attachment_hardpoint_missile_tv
         end
 
-        -- Only take over Revolution's quick open/close gesture in optical views.
-        -- Give an ordinary map press six ticks before displaying the map to avoid
-        -- a bright flash on a fast double tap. Leave radar and spectator inputs alone.
+        -- CC2 sends the HUD a latched map bit. Either edge is one press. Only
+        -- players who have bound Vehicle Map to Alt get the single-press mode.
+        -- The key number is a binding, never a keyboard poll or a key event.
+        local function has_alt_binding()
+            if not update_get_input_binding_keyboard_key then return false end
+            local ok, key = pcall(update_get_input_binding_keyboard_key, e_game_input.map_overlay)
+            return ok and (key == 342 or key == 346)
+        end
+        local function toggle(now)
+            state.active, state.last_switch = not state.active, now
+            state.hint_until = now+32
+        end
+        local function alt_input(now, raw, optic)
+            local pressed = raw ~= state.raw
+            state.raw = raw
+            if not optic or update_get_active_input_type() ~= e_active_input.keyboard then
+                -- A previous WHOT press may have left the engine bit inverted
+                -- relative to the drawn map. Preserve one press per radar step.
+                state.pending = nil
+                if pressed then state.map = not state.map end
+                return state.map
+            end
+            state.alt_hint = true
+            -- Commit only once the second press window has expired. This avoids
+            -- flashing WHOT when opening the map. A single press closes the map.
+            if state.pending and now-state.pending >= 9 then
+                state.pending = nil
+                toggle(now)
+            end
+            if pressed then
+                if state.map then
+                    state.map = false
+                elseif state.pending then
+                    state.pending, state.map = nil, true
+                else
+                    state.pending = now
+                end
+            end
+            g_last_map_overlay = state.map
+            return state.map
+        end
         local function input(peer, vehicle)
             local now = update_get_logic_tick()
-            if not g_is_connected or not vehicle or not vehicle:get() or get_is_spectator_mode() then
-                state.opened, state.vehicle, state.active = nil,nil,false
-                return false
+            local raw = g_is_map_overlay
+            state.alt_hint = false
+            if not g_is_connected or not vehicle or not vehicle:get() then
+                state.vehicle, state.active = nil,false
+                return raw
             end
             local vid = vehicle:get_id()
             if state.peer ~= peer or state.vehicle ~= vid or (state.tick and now < state.tick) then
-                state = { peer=peer, vehicle=vid, active=false, last_switch=now-100, hint_until=now+125 }
+                state = { peer=peer, vehicle=vid, active=false, last_switch=now-100,
+                          hint_until=now+125, raw=raw, map=false }
             end
             state.tick = now
             local slot = g_selected_attachment_index
-            if state.slot ~= slot then state.opened, state.slot = nil,slot end
-            if not eligible(vehicle:get_attachment(slot)) then
+            local alt = has_alt_binding()
+            if state.alt ~= nil and state.alt ~= alt then
+                state.raw, state.map = raw, raw
+                state.pending, state.opened = nil, nil
+            end
+            state.alt = alt
+            if state.slot ~= slot then state.opened, state.pending, state.slot = nil,nil,slot end
+            local spectator = get_is_spectator_mode()
+            if spectator then state.active, state.hint_until = false, -1 end
+            local optic = not spectator and eligible(vehicle:get_attachment(slot))
+            if alt then return alt_input(now,raw,optic) end
+            -- Tab and custom non-Alt bindings retain the previous gesture.
+            if not optic then
                 state.opened = nil
-                return false
+                return raw
             end
             local waiting = false
-            if g_is_map_overlay then
+            if raw then
                 if not state.opened and not g_last_map_overlay then state.opened = now end
                 waiting = state.opened ~= nil and now-state.opened < 6
             elseif state.opened then
                 local dt = now-state.opened
                 if dt >= 0 and dt < 10 and now-state.last_switch >= 10 then
-                    state.active, state.last_switch = not state.active, now
-                    state.hint_until = now+32
+                    toggle(now)
                 end
                 state.opened = nil
             end
             -- Avoid also switching Revolution's horizon ladder on this gesture.
             -- g_map_toggle is otherwise used for the AWACS/radar modes only.
-            g_last_map_overlay = g_is_map_overlay and not waiting
-            return waiting
+            g_last_map_overlay = raw and not waiting
+            return g_last_map_overlay
         end
 
         local function blob(x,y,value)
@@ -286,7 +337,8 @@ do
                 view(w,h,map,own,attachment)
                 text = "WHOT"
             elseif state.tick < state.hint_until then
-                text = (state.tick-state.last_switch < 32) and "IR OFF" or "IR  2x MAP"
+                text = (state.tick-state.last_switch < 32) and "IR OFF" or
+                       (state.alt_hint and "IR  ALT" or "IR  2x MAP")
             end
             if text then
                 local x,y = floor(w*.5)+83, floor(h*.5)-69
@@ -306,17 +358,26 @@ do
                 if type(print)=="function" then print("White Hot HUD: "..tostring(err)) end
             end
         end
+        local original_hint = update_add_ui_interaction
+        if original_hint then
+            update_add_ui_interaction = function(text,action,...)
+                if action == e_game_input.map_overlay and state.alt_hint and not g_is_map_overlay then
+                    text = "WHOT / 2x " .. update_get_loc(e_loc.upp_map)
+                end
+                return original_hint(text,action,...)
+            end
+        end
         real_update = function(w,h,fraction,dt,peer,vehicle,map)
             local raw = g_is_map_overlay
-            local ok,waiting = pcall(input,peer,vehicle)
+            local ok,visible = pcall(input,peer,vehicle)
             if not ok then
                 state.active=false
-                report(waiting)
-            elseif waiting then
-                g_is_map_overlay = false
+                report(visible)
+            else
+                g_is_map_overlay = visible
             end
             original_update(w,h,fraction,dt,peer,vehicle,map)
-            if ok and waiting then g_is_map_overlay=raw end
+            g_is_map_overlay=raw
         end
         -- This is the first draw after Revolution's connection, radar and map
         -- checks. Reticles, aircraft instruments and targeting are drawn on top.

@@ -1119,12 +1119,14 @@
     {
       "target": "content/scripts/library_custom_8.lua",
       "source": "mods/RevolutionWhiteHot/content/scripts/library_custom_8.lua",
-      "sha256": "c24bb85f6eb6dcda396f1306553ed57a718b7d7317056a619ea3cd974031ddfb"
+      "sha256": "4798526b1ff37919e1789444d447bd65266230d42b2278969d9ff14916dc6364",
+      "previousSHA256": "c24bb85f6eb6dcda396f1306553ed57a718b7d7317056a619ea3cd974031ddfb"
     },
     {
       "target": "mod.xml",
       "source": "mods/RevolutionWhiteHot/mod.xml",
-      "sha256": "6d04d194c8c02d02d65ed876aefbd7878eea5bbc54f99297427eb441307feaa6"
+      "sha256": "833e99c3b422995f764798e4c680d02c5f9730ebe1bdbf4d5f41af4d1af79fc2",
+      "previousSHA256": "6d04d194c8c02d02d65ed876aefbd7878eea5bbc54f99297427eb441307feaa6"
     },
     {
       "target": "thumbnail.png",
